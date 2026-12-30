@@ -1,0 +1,86 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup Label="Globals">
+    <SccProjectName>%24/ZITSWebsite/companyZITS</SccProjectName>
+    <SccProvider>{4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}</SccProvider>
+    <SccAuxPath>https://dev.azure.com/midozahran18</SccAuxPath>
+    <SccLocalPath>.</SccLocalPath>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <ApplicationIcon />
+    <OutputType>Exe</OutputType>
+    <StartupObject />
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);1591</NoWarn>
+  </PropertyGroup>
+  
+  <ItemGroup>
+    <Compile Remove="Extensions\**" />
+    <Compile Remove="UsersControllers\**" />
+    <Compile Remove="wwwroot\UploadedFiles\PackagePhotos\**" />
+    <Compile Remove="wwwroot\UploadedFiles\Reviews\**" />
+    <Compile Remove="wwwroot\UploadedFiles\TechnicalSupportPhotos\**" />
+    <Content Remove="Extensions\**" />
+    <Content Remove="UsersControllers\**" />
+    <Content Remove="wwwroot\UploadedFiles\PackagePhotos\**" />
+    <Content Remove="wwwroot\UploadedFiles\Reviews\**" />
+    <Content Remove="wwwroot\UploadedFiles\TechnicalSupportPhotos\**" />
+    <EmbeddedResource Remove="Extensions\**" />
+    <EmbeddedResource Remove="UsersControllers\**" />
+    <EmbeddedResource Remove="wwwroot\UploadedFiles\PackagePhotos\**" />
+    <EmbeddedResource Remove="wwwroot\UploadedFiles\Reviews\**" />
+    <EmbeddedResource Remove="wwwroot\UploadedFiles\TechnicalSupportPhotos\**" />
+    <None Remove="Extensions\**" />
+    <None Remove="UsersControllers\**" />
+    <None Remove="wwwroot\UploadedFiles\PackagePhotos\**" />
+    <None Remove="wwwroot\UploadedFiles\Reviews\**" />
+    <None Remove="wwwroot\UploadedFiles\TechnicalSupportPhotos\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Controllers\AdditionsController.cs" />
+    <Compile Remove="Helpers\Functions.cs" />
+    <Compile Remove="Helpers\PagedList.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <COMReference Include="{a6613cca-b54b-43b0-ae3c-ba7e299c1cc8}">
+      <WrapperTool>tlbimp</WrapperTool>
+      <VersionMinor>0</VersionMinor>
+      <VersionMajor>8</VersionMajor>
+      <Guid>a6613cca-b54b-43b0-ae3c-ba7e299c1cc8</Guid>
+    </COMReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ClosedXML" Version="0.105.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.7" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.7" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Serilog.AspNetCore" Version="8.0.2" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\companyZITS.Core\companyZITS.Core.csproj" />
+    <ProjectReference Include="..\companyZITS.EF\companyZITS.EF.csproj" />
+    <ProjectReference Include="..\companyZITS.Services\companyZITS.Services.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Firebase\" />
+    <Folder Include="wwwroot\UploadedFiles\Chats\Others\" />
+    <Folder Include="wwwroot\UploadedFiles\Chats\Photos\" />
+    <Folder Include="wwwroot\UploadedFiles\Chats\Sounds\" />
+    <Folder Include="wwwroot\UploadedFiles\Chats\Videos\" />
+  </ItemGroup>
+
+</Project>

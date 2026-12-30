@@ -1,0 +1,544 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{DC0E32C8-24E0-4657-B402-F47CE40C32E9}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>WindowsFormsApp1</RootNamespace>
+    <AssemblyName>WindowsFormsApp1</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>%24/ZITSWebsite/WindowsFormsApp1</SccProjectName>
+    <SccLocalPath>.</SccLocalPath>
+    <SccAuxPath>https://dev.azure.com/midozahran18</SccAuxPath>
+    <SccProvider>{4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}</SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ActiveSubscription.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ActiveSubscriptionsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Album.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\AlbumImage.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\App.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Article.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ArticleFavorite.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ArticleFavoritesView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ArticlePhoto.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ArticlePhotosView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ArticleView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Brand.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\BrandsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\CartMenu.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\CartMenusView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\CategoriesView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Category.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\City.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Client.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ClientMenuDeliveryCompany.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ClientMenuDeliveryMethod.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ClientsMenu.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ClientsMenusSetting.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ClientsMenusView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ClientsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\companyZITSModel.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>companyZITSModel.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\companyZITSModel.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\companyZITSModel.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>companyZITSModel.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ComplaintStatus.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Contact.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ContactU.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ContactUsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Country.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\CurrentService.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\CurrentServicesView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\CustomOrderItem.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\DeliveryCompany.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\DeliveryCompanyRequest.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\DeliveryDriver.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\DeliveryMan.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\DeliveryMenStatu.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\DeliveryMenView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\DemoRequest.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\DemoRequestsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\EMRate.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\EMRatesView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\EMSponsered.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\EMSponseredView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Field.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\GetMenuProductOrderStats_Result.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Government.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\HomeSetting.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\HWWSection.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\HWWSectionsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\LandSectionPhoto.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\LandSectionPhotoView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Menu.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenuhatSetting.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenuMainCategoriesView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenuMainCategory.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenuOrderStatu.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenuProduct.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenuProductPrice.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenuProductPricesView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenuProductsFavorite.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenuProductsFavoritesView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenuProductsOffersView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenuProductsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenusOrder.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenusOrdersDetail.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenusOrdersDetailsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenusOrdersView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenuSubCategoriesView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenuSubCategory.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenuVisit.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\MenuVisitsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Notification.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\NotificationsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Order.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\OrderCondition.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\OrderDeliveryStatu.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\OrderDetail.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\OrderDetailsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\OrdersDeliveryLog.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\OrderStatu.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\OrdersView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\OrderType.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\OtpRequest.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\OurNumber.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\OurProgram.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\OurProgramsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\OurTeam.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\OurTeamsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Package.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\PackageDetail.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\PackageDetailView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\PackagesView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Payment.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\PaymentMethod.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\PaymentStatu.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\PaymentsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\PhoneVerification.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\PricingPlan.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Product.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ProductImage.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ProductImagesView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ProductRating.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ProductRatingsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ProductStatu.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ProductsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ProfileView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ProgramActivitiesView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ProgramActivity.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ProgramFeature.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ProgramFeaturesView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ProgramPhoto.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ProgramPhotosView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Review.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\ReviewsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\Screen.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\SubscriptionRequest.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\SupportComplaint.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\SupportComplaintImage.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\SupportComplaintView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\sysdiagram.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\SystemImage.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\UPFavorite.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\UPFavoritesView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\User.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\UserCartItem.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\UserCartItemsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\UserDevice.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\UserPerm.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\UserPermsView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\UsersAddress.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\UsersAddressView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\UsersLocation.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\UsersView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\UserType.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\WorkingHour.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="NewFolder1\WorkingHoursView.cs">
+      <DependentUpon>companyZITSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EntityDeploy Include="NewFolder1\companyZITSModel.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>companyZITSModel.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="NewFolder1\companyZITSModel.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>companyZITSModel.Context.cs</LastGenOutput>
+      <DependentUpon>companyZITSModel.edmx</DependentUpon>
+    </Content>
+    <Content Include="NewFolder1\companyZITSModel.edmx.sql" />
+    <Content Include="NewFolder1\companyZITSModel.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>companyZITSModel.cs</LastGenOutput>
+      <DependentUpon>companyZITSModel.edmx</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

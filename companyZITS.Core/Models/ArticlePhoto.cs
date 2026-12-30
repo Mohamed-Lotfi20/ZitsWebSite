@@ -1,0 +1,29 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.Text.Json.Serialization;
+
+namespace companyZITS.Core.Models
+{
+
+    public class ArticlePhoto
+    {
+
+        public int Id { get; set; }
+        public int ArticleId { get; set; }
+        public string? PhotoURL { get; set; }
+        public string? PhotoTitle { get; set; }
+        public string? PhotoDiscription { get; set; }
+        public Nullable<System.DateTime> InsertedDate { get; set; }
+        public int InsertedUserId { get; set; }
+        public Nullable<int> LastModifiedUserId { get; set; }
+        public Nullable<System.DateTime> LastModifiedDate { get; set; }
+        public Nullable<bool> IsDeleted { get; set; }
+        [JsonIgnore]
+        public virtual Article Article { get; set; }
+        [JsonIgnore]
+        public virtual User User { get; set; }
+
+
+    }
+}

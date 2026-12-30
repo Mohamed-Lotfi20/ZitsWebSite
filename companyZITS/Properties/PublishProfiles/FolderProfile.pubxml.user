@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>D:\Publish\companyZITS</_PublishTargetUrl>
+    <History>True|2026-12-30T16:52:40.9499899Z||;True|2026-12-30T18:38:01.1635685+02:00||;True|2026-12-30T18:12:08.8955257+02:00||;True|2026-12-30T18:00:09.0585942+02:00||;True|2026-12-30T17:59:40.6000788+02:00||;True|2026-12-30T17:40:10.2950448+02:00||;True|2026-12-30T17:29:41.9362793+02:00||;True|2026-12-29T17:54:36.6698335+02:00||;True|2026-12-29T17:18:45.9873217+02:00||;True|2026-12-29T17:11:58.7346515+02:00||;True|2026-12-29T15:05:22.3031269+02:00||;True|2026-12-29T14:21:59.8421133+02:00||;True|2026-12-29T14:21:40.1594617+02:00||;True|2026-12-29T14:21:30.6499574+02:00||;True|2026-12-29T14:13:52.1243976+02:00||;True|2026-12-29T14:13:44.0011179+02:00||;True|2026-12-29T14:13:28.7317455+02:00||;False|2026-12-29T14:12:38.2646146+02:00||;True|2026-12-27T11:50:35.8826796+02:00||;True|2026-12-24T17:11:06.6465931+02:00||;True|2026-12-24T11:43:12.3462135+02:00||;True|2026-12-23T18:06:38.4022484+02:00||;True|2026-12-23T18:05:17.6494212+02:00||;True|2026-12-23T17:50:09.8291208+02:00||;True|2026-12-23T15:45:21.5169243+02:00||;True|2026-12-23T12:14:58.8606659+02:00||;True|2026-12-22T14:38:16.0465275+02:00||;True|2026-12-21T15:33:00.7875629+02:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>

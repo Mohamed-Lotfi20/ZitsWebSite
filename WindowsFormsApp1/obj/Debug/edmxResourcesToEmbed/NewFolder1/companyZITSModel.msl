@@ -1,0 +1,2539 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="StoreContainer" CdmEntityContainer="companyZITSEntities">
+    <FunctionImportMapping FunctionImportName="GetMenuProductOrderStats" FunctionName="Store.GetMenuProductOrderStats">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="companyZITSModel.GetMenuProductOrderStats_Result">
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="ProductCount" ColumnName="ProductCount" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="sp_alterdiagram" FunctionName="Store.sp_alterdiagram" />
+    <FunctionImportMapping FunctionImportName="sp_creatediagram" FunctionName="Store.sp_creatediagram" />
+    <FunctionImportMapping FunctionImportName="sp_dropdiagram" FunctionName="Store.sp_dropdiagram" />
+    <FunctionImportMapping FunctionImportName="sp_helpdiagramdefinition" FunctionName="Store.sp_helpdiagramdefinition" />
+    <FunctionImportMapping FunctionImportName="sp_helpdiagrams" FunctionName="Store.sp_helpdiagrams" />
+    <FunctionImportMapping FunctionImportName="sp_renamediagram" FunctionName="Store.sp_renamediagram" />
+    <FunctionImportMapping FunctionImportName="sp_upgraddiagrams" FunctionName="Store.sp_upgraddiagrams" />
+    <EntitySetMapping Name="ActiveSubscriptions">
+      <EntityTypeMapping TypeName="companyZITSModel.ActiveSubscription">
+        <MappingFragment StoreEntitySet="ActiveSubscriptions">
+          <ScalarProperty Name="CreatedAt" ColumnName="CreatedAt" />
+          <ScalarProperty Name="EndDate" ColumnName="EndDate" />
+          <ScalarProperty Name="StartDate" ColumnName="StartDate" />
+          <ScalarProperty Name="PricingId" ColumnName="PricingId" />
+          <ScalarProperty Name="LicenseTypeId" ColumnName="LicenseTypeId" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="RequestId" ColumnName="RequestId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="AlbumImages">
+      <EntityTypeMapping TypeName="companyZITSModel.AlbumImage">
+        <MappingFragment StoreEntitySet="AlbumImages">
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="ImageUrl" ColumnName="ImageUrl" />
+          <ScalarProperty Name="AlbumId" ColumnName="AlbumId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Albums">
+      <EntityTypeMapping TypeName="companyZITSModel.Album">
+        <MappingFragment StoreEntitySet="Albums">
+          <ScalarProperty Name="Thumbnail" ColumnName="Thumbnail" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="AlbumType" ColumnName="AlbumType" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Apps">
+      <EntityTypeMapping TypeName="companyZITSModel.App">
+        <MappingFragment StoreEntitySet="Apps">
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ArticleFavorites">
+      <EntityTypeMapping TypeName="companyZITSModel.ArticleFavorite">
+        <MappingFragment StoreEntitySet="ArticleFavorites">
+          <ScalarProperty Name="IsActive" ColumnName="IsActive" />
+          <ScalarProperty Name="ArticleId" ColumnName="ArticleId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ArticlePhotos">
+      <EntityTypeMapping TypeName="companyZITSModel.ArticlePhoto">
+        <MappingFragment StoreEntitySet="ArticlePhotos">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="ArticleId" ColumnName="ArticleId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Articles">
+      <EntityTypeMapping TypeName="companyZITSModel.Article">
+        <MappingFragment StoreEntitySet="Articles">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="IsArabic" ColumnName="IsArabic" />
+          <ScalarProperty Name="IsInTop" ColumnName="IsInTop" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="ViewsCount" ColumnName="ViewsCount" />
+          <ScalarProperty Name="Creator" ColumnName="Creator" />
+          <ScalarProperty Name="CreationDate" ColumnName="CreationDate" />
+          <ScalarProperty Name="Discription_En" ColumnName="Discription_En" />
+          <ScalarProperty Name="Discription_Ar" ColumnName="Discription_Ar" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title_Ar" ColumnName="Title_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Brands">
+      <EntityTypeMapping TypeName="companyZITSModel.Brand">
+        <MappingFragment StoreEntitySet="Brands">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CartMenus">
+      <EntityTypeMapping TypeName="companyZITSModel.CartMenu">
+        <MappingFragment StoreEntitySet="CartMenus">
+          <ScalarProperty Name="ParentId" ColumnName="ParentId" />
+          <ScalarProperty Name="Total" ColumnName="Total" />
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+          <ScalarProperty Name="ProductPriceId" ColumnName="ProductPriceId" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Categories">
+      <EntityTypeMapping TypeName="companyZITSModel.Category">
+        <MappingFragment StoreEntitySet="Categories">
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="IsInTop5" ColumnName="IsInTop5" />
+          <ScalarProperty Name="Name_EN" ColumnName="Name_EN" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Cities">
+      <EntityTypeMapping TypeName="companyZITSModel.City">
+        <MappingFragment StoreEntitySet="Cities">
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="GovernmentId" ColumnName="GovernmentId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ClientMenuDeliveryCompanies">
+      <EntityTypeMapping TypeName="companyZITSModel.ClientMenuDeliveryCompany">
+        <MappingFragment StoreEntitySet="ClientMenuDeliveryCompanies">
+          <ScalarProperty Name="CreatedAt" ColumnName="CreatedAt" />
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="IsActive" ColumnName="IsActive" />
+          <ScalarProperty Name="DeliveryFeeType" ColumnName="DeliveryFeeType" />
+          <ScalarProperty Name="DeliveryCompanyId" ColumnName="DeliveryCompanyId" />
+          <ScalarProperty Name="ClientMenuId" ColumnName="ClientMenuId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ClientMenuDeliveryMethods">
+      <EntityTypeMapping TypeName="companyZITSModel.ClientMenuDeliveryMethod">
+        <MappingFragment StoreEntitySet="ClientMenuDeliveryMethod">
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Clients">
+      <EntityTypeMapping TypeName="companyZITSModel.Client">
+        <MappingFragment StoreEntitySet="Clients">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertDate" ColumnName="InsertDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="JobTitle_En" ColumnName="JobTitle_En" />
+          <ScalarProperty Name="JobTitle_Ar" ColumnName="JobTitle_Ar" />
+          <ScalarProperty Name="ActivityName" ColumnName="ActivityName" />
+          <ScalarProperty Name="CompanyName" ColumnName="CompanyName" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ClientsMenus">
+      <EntityTypeMapping TypeName="companyZITSModel.ClientsMenu">
+        <MappingFragment StoreEntitySet="ClientsMenus">
+          <ScalarProperty Name="DelivryMethod" ColumnName="DelivryMethod" />
+          <ScalarProperty Name="CoverURL" ColumnName="CoverURL" />
+          <ScalarProperty Name="IsDeliveryResponsibiltyMenu" ColumnName="IsDeliveryResponsibiltyMenu" />
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="IsSentNotify" ColumnName="IsSentNotify" />
+          <ScalarProperty Name="ToTime" ColumnName="ToTime" />
+          <ScalarProperty Name="FromTime" ColumnName="FromTime" />
+          <ScalarProperty Name="IsOpen" ColumnName="IsOpen" />
+          <ScalarProperty Name="IsVisable" ColumnName="IsVisable" />
+          <ScalarProperty Name="IsSponser" ColumnName="IsSponser" />
+          <ScalarProperty Name="VisitsCount" ColumnName="VisitsCount" />
+          <ScalarProperty Name="Longitude" ColumnName="Longitude" />
+          <ScalarProperty Name="Latitude" ColumnName="Latitude" />
+          <ScalarProperty Name="HasNoImage" ColumnName="HasNoImage" />
+          <ScalarProperty Name="QRCodePath" ColumnName="QRCodePath" />
+          <ScalarProperty Name="LogoURL" ColumnName="LogoURL" />
+          <ScalarProperty Name="PdfURL" ColumnName="PdfURL" />
+          <ScalarProperty Name="Notes" ColumnName="Notes" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="ExpireDate" ColumnName="ExpireDate" />
+          <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+          <ScalarProperty Name="OrderConditionId" ColumnName="OrderConditionId" />
+          <ScalarProperty Name="FieldId" ColumnName="FieldId" />
+          <ScalarProperty Name="Address_En" ColumnName="Address_En" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+          <ScalarProperty Name="GovernmentId" ColumnName="GovernmentId" />
+          <ScalarProperty Name="ClientName_En" ColumnName="ClientName_En" />
+          <ScalarProperty Name="ClientName" ColumnName="ClientName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="No" ColumnName="No" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ClientsMenusSettings">
+      <EntityTypeMapping TypeName="companyZITSModel.ClientsMenusSetting">
+        <MappingFragment StoreEntitySet="ClientsMenusSettings">
+          <ScalarProperty Name="IsTakeAway" ColumnName="IsTakeAway" />
+          <ScalarProperty Name="IsHall" ColumnName="IsHall" />
+          <ScalarProperty Name="IsDelivery" ColumnName="IsDelivery" />
+          <ScalarProperty Name="IsCar" ColumnName="IsCar" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ComplaintStatuses">
+      <EntityTypeMapping TypeName="companyZITSModel.ComplaintStatus">
+        <MappingFragment StoreEntitySet="ComplaintStatuses">
+          <ScalarProperty Name="DescriptionEn" ColumnName="DescriptionEn" />
+          <ScalarProperty Name="DescriptionAr" ColumnName="DescriptionAr" />
+          <ScalarProperty Name="TitleEn" ColumnName="TitleEn" />
+          <ScalarProperty Name="TitleAr" ColumnName="TitleAr" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Contacts">
+      <EntityTypeMapping TypeName="companyZITSModel.Contact">
+        <MappingFragment StoreEntitySet="Contacts">
+          <ScalarProperty Name="GovernmentId" ColumnName="GovernmentId" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+          <ScalarProperty Name="ClientId" ColumnName="ClientId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="UserMenuId" ColumnName="UserMenuId" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ContactUs">
+      <EntityTypeMapping TypeName="companyZITSModel.ContactU">
+        <MappingFragment StoreEntitySet="ContactUs">
+          <ScalarProperty Name="Message" ColumnName="Message" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="id" ColumnName="id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Countries">
+      <EntityTypeMapping TypeName="companyZITSModel.Country">
+        <MappingFragment StoreEntitySet="Countries">
+          <ScalarProperty Name="Language_En" ColumnName="Language_En" />
+          <ScalarProperty Name="Language_Ar" ColumnName="Language_Ar" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Code" ColumnName="Code" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CurrentServices">
+      <EntityTypeMapping TypeName="companyZITSModel.CurrentService">
+        <MappingFragment StoreEntitySet="CurrentServices">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="Url" ColumnName="Url" />
+          <ScalarProperty Name="IconUrl" ColumnName="IconUrl" />
+          <ScalarProperty Name="SubTitle_En" ColumnName="SubTitle_En" />
+          <ScalarProperty Name="SubTitle_Ar" ColumnName="SubTitle_Ar" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title_Ar" ColumnName="Title_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CustomOrderItems">
+      <EntityTypeMapping TypeName="companyZITSModel.CustomOrderItem">
+        <MappingFragment StoreEntitySet="CustomOrderItems">
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="OrderId" ColumnName="OrderId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DeliveryCompanies">
+      <EntityTypeMapping TypeName="companyZITSModel.DeliveryCompany">
+        <MappingFragment StoreEntitySet="DeliveryCompanies">
+          <ScalarProperty Name="UserName" ColumnName="UserName" />
+          <ScalarProperty Name="PasswordHash" ColumnName="PasswordHash" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="CreatedAt" ColumnName="CreatedAt" />
+          <ScalarProperty Name="IntegrationType" ColumnName="IntegrationType" />
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="IsActive" ColumnName="IsActive" />
+          <ScalarProperty Name="AdminPhone" ColumnName="AdminPhone" />
+          <ScalarProperty Name="ContactPhone" ColumnName="ContactPhone" />
+          <ScalarProperty Name="BaseWebsiteUrl" ColumnName="BaseWebsiteUrl" />
+          <ScalarProperty Name="CommercialRegister" ColumnName="CommercialRegister" />
+          <ScalarProperty Name="TaxNumber" ColumnName="TaxNumber" />
+          <ScalarProperty Name="CommissionPercentage" ColumnName="CommissionPercentage" />
+          <ScalarProperty Name="LogoUrl" ColumnName="LogoUrl" />
+          <ScalarProperty Name="NameEn" ColumnName="NameEn" />
+          <ScalarProperty Name="NameAr" ColumnName="NameAr" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DeliveryCompanyRequests">
+      <EntityTypeMapping TypeName="companyZITSModel.DeliveryCompanyRequest">
+        <MappingFragment StoreEntitySet="DeliveryCompanyRequests">
+          <ScalarProperty Name="UserName" ColumnName="UserName" />
+          <ScalarProperty Name="PasswordHash" ColumnName="PasswordHash" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="CreatedAt" ColumnName="CreatedAt" />
+          <ScalarProperty Name="ReviewedAt" ColumnName="ReviewedAt" />
+          <ScalarProperty Name="DeliveryCompanyId" ColumnName="DeliveryCompanyId" />
+          <ScalarProperty Name="RejectionReason" ColumnName="RejectionReason" />
+          <ScalarProperty Name="Status" ColumnName="Status" />
+          <ScalarProperty Name="AdminPhone" ColumnName="AdminPhone" />
+          <ScalarProperty Name="ContactPhone" ColumnName="ContactPhone" />
+          <ScalarProperty Name="BaseWebsiteUrl" ColumnName="BaseWebsiteUrl" />
+          <ScalarProperty Name="CommercialRegister" ColumnName="CommercialRegister" />
+          <ScalarProperty Name="TaxNumber" ColumnName="TaxNumber" />
+          <ScalarProperty Name="ProposedCommissionPercentage" ColumnName="ProposedCommissionPercentage" />
+          <ScalarProperty Name="LogoUrl" ColumnName="LogoUrl" />
+          <ScalarProperty Name="NameEn" ColumnName="NameEn" />
+          <ScalarProperty Name="NameAr" ColumnName="NameAr" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DeliveryDrivers">
+      <EntityTypeMapping TypeName="companyZITSModel.DeliveryDriver">
+        <MappingFragment StoreEntitySet="DeliveryDrivers">
+          <ScalarProperty Name="CreateDate" ColumnName="CreateDate" />
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="IsActive" ColumnName="IsActive" />
+          <ScalarProperty Name="GuaranteeFormURL" ColumnName="GuaranteeFormURL" />
+          <ScalarProperty Name="ResponsibilityFormURL" ColumnName="ResponsibilityFormURL" />
+          <ScalarProperty Name="CriminalRecordURL" ColumnName="CriminalRecordURL" />
+          <ScalarProperty Name="VehicleLicenseURL" ColumnName="VehicleLicenseURL" />
+          <ScalarProperty Name="DrivingLicenseURL" ColumnName="DrivingLicenseURL" />
+          <ScalarProperty Name="NationalIdURL" ColumnName="NationalIdURL" />
+          <ScalarProperty Name="GuaranteeFormLocation" ColumnName="GuaranteeFormLocation" />
+          <ScalarProperty Name="VehicleNumber" ColumnName="VehicleNumber" />
+          <ScalarProperty Name="DrivingLicenseNumber" ColumnName="DrivingLicenseNumber" />
+          <ScalarProperty Name="NationalId" ColumnName="NationalId" />
+          <ScalarProperty Name="Password" ColumnName="Password" />
+          <ScalarProperty Name="Username" ColumnName="Username" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="NameEn" ColumnName="NameEn" />
+          <ScalarProperty Name="NameAr" ColumnName="NameAr" />
+          <ScalarProperty Name="DeliveryCompanyId" ColumnName="DeliveryCompanyId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DeliveryMen">
+      <EntityTypeMapping TypeName="companyZITSModel.DeliveryMan">
+        <MappingFragment StoreEntitySet="DeliveryMen">
+          <ScalarProperty Name="Longitude" ColumnName="Longitude" />
+          <ScalarProperty Name="Latitude" ColumnName="Latitude" />
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="GuaranteeFormLocation" ColumnName="GuaranteeFormLocation" />
+          <ScalarProperty Name="GuaranteeFormURL" ColumnName="GuaranteeFormURL" />
+          <ScalarProperty Name="ResponsibilityFormURL" ColumnName="ResponsibilityFormURL" />
+          <ScalarProperty Name="CriminalRecordURL" ColumnName="CriminalRecordURL" />
+          <ScalarProperty Name="VehicleLicenseURL" ColumnName="VehicleLicenseURL" />
+          <ScalarProperty Name="VehicleNumber" ColumnName="VehicleNumber" />
+          <ScalarProperty Name="DrivingLicenseURL" ColumnName="DrivingLicenseURL" />
+          <ScalarProperty Name="DrivingLicenseNumber" ColumnName="DrivingLicenseNumber" />
+          <ScalarProperty Name="NationalIdURL" ColumnName="NationalIdURL" />
+          <ScalarProperty Name="NationalId" ColumnName="NationalId" />
+          <ScalarProperty Name="StatusId" ColumnName="StatusId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DeliveryMenStatus">
+      <EntityTypeMapping TypeName="companyZITSModel.DeliveryMenStatu">
+        <MappingFragment StoreEntitySet="DeliveryMenStatus">
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DemoRequests">
+      <EntityTypeMapping TypeName="companyZITSModel.DemoRequest">
+        <MappingFragment StoreEntitySet="DemoRequests">
+          <ScalarProperty Name="IsDone" ColumnName="IsDone" />
+          <ScalarProperty Name="CompanyName" ColumnName="CompanyName" />
+          <ScalarProperty Name="ActivityType" ColumnName="ActivityType" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="EMRates">
+      <EntityTypeMapping TypeName="companyZITSModel.EMRate">
+        <MappingFragment StoreEntitySet="EMRates">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="Comment" ColumnName="Comment" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="EMSponsereds">
+      <EntityTypeMapping TypeName="companyZITSModel.EMSponsered">
+        <MappingFragment StoreEntitySet="EMSponsered">
+          <ScalarProperty Name="CollectedValue" ColumnName="CollectedValue" />
+          <ScalarProperty Name="DayCost" ColumnName="DayCost" />
+          <ScalarProperty Name="Cost" ColumnName="Cost" />
+          <ScalarProperty Name="IsActive" ColumnName="IsActive" />
+          <ScalarProperty Name="EndDate" ColumnName="EndDate" />
+          <ScalarProperty Name="StartDate" ColumnName="StartDate" />
+          <ScalarProperty Name="EMenuId" ColumnName="EMenuId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Fields">
+      <EntityTypeMapping TypeName="companyZITSModel.Field">
+        <MappingFragment StoreEntitySet="Fields">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="ImageURL" ColumnName="ImageURL" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Governments">
+      <EntityTypeMapping TypeName="companyZITSModel.Government">
+        <MappingFragment StoreEntitySet="Governments">
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="HomeSettings">
+      <EntityTypeMapping TypeName="companyZITSModel.HomeSetting">
+        <MappingFragment StoreEntitySet="HomeSettings">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="LSubName_En" ColumnName="LSubName_En" />
+          <ScalarProperty Name="LSubName_Ar" ColumnName="LSubName_Ar" />
+          <ScalarProperty Name="LName_En" ColumnName="LName_En" />
+          <ScalarProperty Name="LName_Ar" ColumnName="LName_Ar" />
+          <ScalarProperty Name="KeyCode" ColumnName="KeyCode" />
+          <ScalarProperty Name="OurNumbers" ColumnName="OurNumbers" />
+          <ScalarProperty Name="Address_En" ColumnName="Address_En" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="YoutubeLink" ColumnName="YoutubeLink" />
+          <ScalarProperty Name="WhatsappLink" ColumnName="WhatsappLink" />
+          <ScalarProperty Name="InstgramLink" ColumnName="InstgramLink" />
+          <ScalarProperty Name="TiktokLink" ColumnName="TiktokLink" />
+          <ScalarProperty Name="GithubLink" ColumnName="GithubLink" />
+          <ScalarProperty Name="FacebookLink" ColumnName="FacebookLink" />
+          <ScalarProperty Name="LinkedInLink" ColumnName="LinkedInLink" />
+          <ScalarProperty Name="TwiterLink" ColumnName="TwiterLink" />
+          <ScalarProperty Name="FSSubTitle_En" ColumnName="FSSubTitle_En" />
+          <ScalarProperty Name="FSSubTitle_Ar" ColumnName="FSSubTitle_Ar" />
+          <ScalarProperty Name="FSTitle_En" ColumnName="FSTitle_En" />
+          <ScalarProperty Name="FSTitle_Ar" ColumnName="FSTitle_Ar" />
+          <ScalarProperty Name="RSSubTitle_En" ColumnName="RSSubTitle_En" />
+          <ScalarProperty Name="RSSubTitle_Ar" ColumnName="RSSubTitle_Ar" />
+          <ScalarProperty Name="RSTitle_En" ColumnName="RSTitle_En" />
+          <ScalarProperty Name="RSTitle_Ar" ColumnName="RSTitle_Ar" />
+          <ScalarProperty Name="ShowClientsReviews" ColumnName="ShowClientsReviews" />
+          <ScalarProperty Name="CSSubTitle_En" ColumnName="CSSubTitle_En" />
+          <ScalarProperty Name="CSSubTitle_Ar" ColumnName="CSSubTitle_Ar" />
+          <ScalarProperty Name="CSTitle_En" ColumnName="CSTitle_En" />
+          <ScalarProperty Name="CSTitle_Ar" ColumnName="CSTitle_Ar" />
+          <ScalarProperty Name="HomeClientsCount" ColumnName="HomeClientsCount" />
+          <ScalarProperty Name="ShowClientsInHome" ColumnName="ShowClientsInHome" />
+          <ScalarProperty Name="HomeArticlesCount" ColumnName="HomeArticlesCount" />
+          <ScalarProperty Name="ShowArticlesInHome" ColumnName="ShowArticlesInHome" />
+          <ScalarProperty Name="HWWSliderImageDiscription" ColumnName="HWWSliderImageDiscription" />
+          <ScalarProperty Name="HWWSliderImageTitle" ColumnName="HWWSliderImageTitle" />
+          <ScalarProperty Name="HWWSliderImagePath" ColumnName="HWWSliderImagePath" />
+          <ScalarProperty Name="ShowHowWeWorkInHome" ColumnName="ShowHowWeWorkInHome" />
+          <ScalarProperty Name="DefaultProgrammId" ColumnName="DefaultProgrammId" />
+          <ScalarProperty Name="ShowOurProgrammesInHome" ColumnName="ShowOurProgrammesInHome" />
+          <ScalarProperty Name="ShowBestSeller" ColumnName="ShowBestSeller" />
+          <ScalarProperty Name="ShowTodayOffer" ColumnName="ShowTodayOffer" />
+          <ScalarProperty Name="ShowRecentlyArrived" ColumnName="ShowRecentlyArrived" />
+          <ScalarProperty Name="LPImageDiscription" ColumnName="LPImageDiscription" />
+          <ScalarProperty Name="LPImageTitle" ColumnName="LPImageTitle" />
+          <ScalarProperty Name="LPImagePath" ColumnName="LPImagePath" />
+          <ScalarProperty Name="LPSubTitle_En" ColumnName="LPSubTitle_En" />
+          <ScalarProperty Name="LPSubTitle_Ar" ColumnName="LPSubTitle_Ar" />
+          <ScalarProperty Name="LPTitle_En" ColumnName="LPTitle_En" />
+          <ScalarProperty Name="LPTitle_Ar" ColumnName="LPTitle_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="HWWSections">
+      <EntityTypeMapping TypeName="companyZITSModel.HWWSection">
+        <MappingFragment StoreEntitySet="HWWSections">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Discription_En" ColumnName="Discription_En" />
+          <ScalarProperty Name="Discription_Ar" ColumnName="Discription_Ar" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title_Ar" ColumnName="Title_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="LandSectionPhotos">
+      <EntityTypeMapping TypeName="companyZITSModel.LandSectionPhoto">
+        <MappingFragment StoreEntitySet="LandSectionPhotos">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="PhotoUrl" ColumnName="PhotoUrl" />
+          <ScalarProperty Name="SubTitle_En" ColumnName="SubTitle_En" />
+          <ScalarProperty Name="SubTitle_Ar" ColumnName="SubTitle_Ar" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title_Ar" ColumnName="Title_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenuhatSettings">
+      <EntityTypeMapping TypeName="companyZITSModel.MenuhatSetting">
+        <MappingFragment StoreEntitySet="MenuhatSettings">
+          <ScalarProperty Name="AboutUs" ColumnName="AboutUs" />
+          <ScalarProperty Name="WhatsAppBotNo" ColumnName="WhatsAppBotNo" />
+          <ScalarProperty Name="TechnicalSupportNumber3" ColumnName="TechnicalSupportNumber3" />
+          <ScalarProperty Name="TechnicalSupportNumber2" ColumnName="TechnicalSupportNumber2" />
+          <ScalarProperty Name="TechnicalSupportNumber1" ColumnName="TechnicalSupportNumber1" />
+          <ScalarProperty Name="WebsiteLink" ColumnName="WebsiteLink" />
+          <ScalarProperty Name="TiktokLink" ColumnName="TiktokLink" />
+          <ScalarProperty Name="XLink" ColumnName="XLink" />
+          <ScalarProperty Name="InstagramLink" ColumnName="InstagramLink" />
+          <ScalarProperty Name="FacebookLink" ColumnName="FacebookLink" />
+          <ScalarProperty Name="IosLink" ColumnName="IosLink" />
+          <ScalarProperty Name="AndroidLink" ColumnName="AndroidLink" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenuMainCategories">
+      <EntityTypeMapping TypeName="companyZITSModel.MenuMainCategory">
+        <MappingFragment StoreEntitySet="MenuMainCategories">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="CatOrder" ColumnName="CatOrder" />
+          <ScalarProperty Name="Description_En" ColumnName="Description_En" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="No" ColumnName="No" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenuOrderStatus">
+      <EntityTypeMapping TypeName="companyZITSModel.MenuOrderStatu">
+        <MappingFragment StoreEntitySet="MenuOrderStatus">
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenuProductPrices">
+      <EntityTypeMapping TypeName="companyZITSModel.MenuProductPrice">
+        <MappingFragment StoreEntitySet="MenuProductPrices">
+          <ScalarProperty Name="OneClickProductId" ColumnName="OneClickProductId" />
+          <ScalarProperty Name="OneClickParentId" ColumnName="OneClickParentId" />
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="DiscountPercentage" ColumnName="DiscountPercentage" />
+          <ScalarProperty Name="ToTime" ColumnName="ToTime" />
+          <ScalarProperty Name="FromTime" ColumnName="FromTime" />
+          <ScalarProperty Name="IsOffer" ColumnName="IsOffer" />
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="MenuProductId" ColumnName="MenuProductId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenuProducts">
+      <EntityTypeMapping TypeName="companyZITSModel.MenuProduct">
+        <MappingFragment StoreEntitySet="MenuProducts">
+          <ScalarProperty Name="ParentId" ColumnName="ParentId" />
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="DiscountPercentage" ColumnName="DiscountPercentage" />
+          <ScalarProperty Name="ToTime" ColumnName="ToTime" />
+          <ScalarProperty Name="FromTime" ColumnName="FromTime" />
+          <ScalarProperty Name="IsOffer" ColumnName="IsOffer" />
+          <ScalarProperty Name="IsHidden" ColumnName="IsHidden" />
+          <ScalarProperty Name="HaveMoreInfo" ColumnName="HaveMoreInfo" />
+          <ScalarProperty Name="Description_En" ColumnName="Description_En" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="MenuSubCategoryId" ColumnName="MenuSubCategoryId" />
+          <ScalarProperty Name="MenuCategoryId" ColumnName="MenuCategoryId" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="No" ColumnName="No" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenuProductsFavorites">
+      <EntityTypeMapping TypeName="companyZITSModel.MenuProductsFavorite">
+        <MappingFragment StoreEntitySet="MenuProductsFavorites">
+          <ScalarProperty Name="MenuProductId" ColumnName="MenuProductId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Menus">
+      <EntityTypeMapping TypeName="companyZITSModel.Menu">
+        <MappingFragment StoreEntitySet="Menus">
+          <ScalarProperty Name="SoftwareId" ColumnName="SoftwareId" />
+          <ScalarProperty Name="ShortCutKeys" ColumnName="ShortCutKeys" />
+          <ScalarProperty Name="FormName" ColumnName="FormName" />
+          <ScalarProperty Name="Caption" ColumnName="Caption" />
+          <ScalarProperty Name="ParentId" ColumnName="ParentId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenusOrders">
+      <EntityTypeMapping TypeName="companyZITSModel.MenusOrder">
+        <MappingFragment StoreEntitySet="MenusOrders">
+          <ScalarProperty Name="Notes" ColumnName="Notes" />
+          <ScalarProperty Name="Longitude" ColumnName="Longitude" />
+          <ScalarProperty Name="Latitude" ColumnName="Latitude" />
+          <ScalarProperty Name="DeliveryService" ColumnName="DeliveryService" />
+          <ScalarProperty Name="HallNumber" ColumnName="HallNumber" />
+          <ScalarProperty Name="TableNumber" ColumnName="TableNumber" />
+          <ScalarProperty Name="CarNo" ColumnName="CarNo" />
+          <ScalarProperty Name="CarType" ColumnName="CarType" />
+          <ScalarProperty Name="CarColor" ColumnName="CarColor" />
+          <ScalarProperty Name="IsCancel" ColumnName="IsCancel" />
+          <ScalarProperty Name="IsCompleted" ColumnName="IsCompleted" />
+          <ScalarProperty Name="IsDelivery" ColumnName="IsDelivery" />
+          <ScalarProperty Name="IsRecieved" ColumnName="IsRecieved" />
+          <ScalarProperty Name="RefuseReason" ColumnName="RefuseReason" />
+          <ScalarProperty Name="Mobile2" ColumnName="Mobile2" />
+          <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+          <ScalarProperty Name="AddressId" ColumnName="AddressId" />
+          <ScalarProperty Name="OrderDate" ColumnName="OrderDate" />
+          <ScalarProperty Name="OrderTotal" ColumnName="OrderTotal" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="CurrentStatusTime" ColumnName="CurrentStatusTime" />
+          <ScalarProperty Name="OrderTypeId" ColumnName="OrderTypeId" />
+          <ScalarProperty Name="OrderStatusId" ColumnName="OrderStatusId" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenusOrdersDetails">
+      <EntityTypeMapping TypeName="companyZITSModel.MenusOrdersDetail">
+        <MappingFragment StoreEntitySet="MenusOrdersDetails">
+          <ScalarProperty Name="ParentId" ColumnName="ParentId" />
+          <ScalarProperty Name="Total" ColumnName="Total" />
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="ProductPriceId" ColumnName="ProductPriceId" />
+          <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+          <ScalarProperty Name="MenuOrderId" ColumnName="MenuOrderId" />
+          <ScalarProperty Name="ItemId" ColumnName="ItemId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenuSubCategories">
+      <EntityTypeMapping TypeName="companyZITSModel.MenuSubCategory">
+        <MappingFragment StoreEntitySet="MenuSubCategories">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="Description_En" ColumnName="Description_En" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="CatOrder" ColumnName="CatOrder" />
+          <ScalarProperty Name="MenuCategoryId" ColumnName="MenuCategoryId" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="No" ColumnName="No" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenuVisits">
+      <EntityTypeMapping TypeName="companyZITSModel.MenuVisit">
+        <MappingFragment StoreEntitySet="MenuVisits">
+          <ScalarProperty Name="VisitDate" ColumnName="VisitDate" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="No" ColumnName="No" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Notifications">
+      <EntityTypeMapping TypeName="companyZITSModel.Notification">
+        <MappingFragment StoreEntitySet="Notifications">
+          <ScalarProperty Name="IsReaded" ColumnName="IsReaded" />
+          <ScalarProperty Name="JOString" ColumnName="JOString" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="OrderSerial" ColumnName="OrderSerial" />
+          <ScalarProperty Name="OrderId" ColumnName="OrderId" />
+          <ScalarProperty Name="ScreenId" ColumnName="ScreenId" />
+          <ScalarProperty Name="Photo" ColumnName="Photo" />
+          <ScalarProperty Name="Date" ColumnName="Date" />
+          <ScalarProperty Name="Description_En" ColumnName="Description_En" />
+          <ScalarProperty Name="Description_Ar" ColumnName="Description_Ar" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title_Ar" ColumnName="Title_Ar" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="OrderConditions">
+      <EntityTypeMapping TypeName="companyZITSModel.OrderCondition">
+        <MappingFragment StoreEntitySet="OrderConditions">
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="OrderDeliveryStatus">
+      <EntityTypeMapping TypeName="companyZITSModel.OrderDeliveryStatu">
+        <MappingFragment StoreEntitySet="OrderDeliveryStatus">
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="OrderDetails">
+      <EntityTypeMapping TypeName="companyZITSModel.OrderDetail">
+        <MappingFragment StoreEntitySet="OrderDetails">
+          <ScalarProperty Name="TotalPrice" ColumnName="TotalPrice" />
+          <ScalarProperty Name="UnitPrice" ColumnName="UnitPrice" />
+          <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+          <ScalarProperty Name="PackageId" ColumnName="PackageId" />
+          <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+          <ScalarProperty Name="OrderId" ColumnName="OrderId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Orders">
+      <EntityTypeMapping TypeName="companyZITSModel.Order">
+        <MappingFragment StoreEntitySet="Orders">
+          <ScalarProperty Name="RecievedFromCS" ColumnName="RecievedFromCS" />
+          <ScalarProperty Name="SendToCS" ColumnName="SendToCS" />
+          <ScalarProperty Name="Notes" ColumnName="Notes" />
+          <ScalarProperty Name="DeliveryDate" ColumnName="DeliveryDate" />
+          <ScalarProperty Name="TotalAmount" ColumnName="TotalAmount" />
+          <ScalarProperty Name="Discount" ColumnName="Discount" />
+          <ScalarProperty Name="ClientMobile2" ColumnName="ClientMobile2" />
+          <ScalarProperty Name="ClientMobile1" ColumnName="ClientMobile1" />
+          <ScalarProperty Name="ClientPhone" ColumnName="ClientPhone" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+          <ScalarProperty Name="GovernmentId" ColumnName="GovernmentId" />
+          <ScalarProperty Name="OrderDate" ColumnName="OrderDate" />
+          <ScalarProperty Name="OrderStutusId" ColumnName="OrderStutusId" />
+          <ScalarProperty Name="OrderCode" ColumnName="OrderCode" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="OrdersDeliveryLogs">
+      <EntityTypeMapping TypeName="companyZITSModel.OrdersDeliveryLog">
+        <MappingFragment StoreEntitySet="OrdersDeliveryLogs">
+          <ScalarProperty Name="StatusId" ColumnName="StatusId" />
+          <ScalarProperty Name="RespondedAt" ColumnName="RespondedAt" />
+          <ScalarProperty Name="CreatedAt" ColumnName="CreatedAt" />
+          <ScalarProperty Name="DeliveryId" ColumnName="DeliveryId" />
+          <ScalarProperty Name="OrderId" ColumnName="OrderId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="OrderStatus">
+      <EntityTypeMapping TypeName="companyZITSModel.OrderStatu">
+        <MappingFragment StoreEntitySet="OrderStatus">
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="OrderTypes">
+      <EntityTypeMapping TypeName="companyZITSModel.OrderType">
+        <MappingFragment StoreEntitySet="OrderTypes">
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="OtpRequests">
+      <EntityTypeMapping TypeName="companyZITSModel.OtpRequest">
+        <MappingFragment StoreEntitySet="OtpRequests">
+          <ScalarProperty Name="AppId" ColumnName="AppId" />
+          <ScalarProperty Name="OtpExpiryDate" ColumnName="OtpExpiryDate" />
+          <ScalarProperty Name="Otp" ColumnName="Otp" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="OurPrograms">
+      <EntityTypeMapping TypeName="companyZITSModel.OurProgram">
+        <MappingFragment StoreEntitySet="OurPrograms">
+          <ScalarProperty Name="DownloadLink" ColumnName="DownloadLink" />
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="IsInTop" ColumnName="IsInTop" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Description2" ColumnName="Description2" />
+          <ScalarProperty Name="Description1" ColumnName="Description1" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="ProgramId" ColumnName="ProgramId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="OurTeams">
+      <EntityTypeMapping TypeName="companyZITSModel.OurTeam">
+        <MappingFragment StoreEntitySet="OurTeams">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PackageDetails">
+      <EntityTypeMapping TypeName="companyZITSModel.PackageDetail">
+        <MappingFragment StoreEntitySet="PackageDetails">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="Discount" ColumnName="Discount" />
+          <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+          <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+          <ScalarProperty Name="PackageId" ColumnName="PackageId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Packages">
+      <EntityTypeMapping TypeName="companyZITSModel.Package">
+        <MappingFragment StoreEntitySet="Packages">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="IsValid" ColumnName="IsValid" />
+          <ScalarProperty Name="Discount" ColumnName="Discount" />
+          <ScalarProperty Name="ImageURL" ColumnName="ImageURL" />
+          <ScalarProperty Name="Description_En" ColumnName="Description_En" />
+          <ScalarProperty Name="Description_Ar" ColumnName="Description_Ar" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PaymentMethods">
+      <EntityTypeMapping TypeName="companyZITSModel.PaymentMethod">
+        <MappingFragment StoreEntitySet="PaymentMethods">
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Payments">
+      <EntityTypeMapping TypeName="companyZITSModel.Payment">
+        <MappingFragment StoreEntitySet="Payments">
+          <ScalarProperty Name="TransactionID" ColumnName="TransactionID" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="PaymentDate" ColumnName="PaymentDate" />
+          <ScalarProperty Name="OrderId" ColumnName="OrderId" />
+          <ScalarProperty Name="PaymentMethodId" ColumnName="PaymentMethodId" />
+          <ScalarProperty Name="PaymentStatusId" ColumnName="PaymentStatusId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PhoneVerifications">
+      <EntityTypeMapping TypeName="companyZITSModel.PhoneVerification">
+        <MappingFragment StoreEntitySet="PhoneVerifications">
+          <ScalarProperty Name="Attempts" ColumnName="Attempts" />
+          <ScalarProperty Name="VerifiedDate" ColumnName="VerifiedDate" />
+          <ScalarProperty Name="IsVerified" ColumnName="IsVerified" />
+          <ScalarProperty Name="LastCodeSentDate" ColumnName="LastCodeSentDate" />
+          <ScalarProperty Name="LastCodeSent" ColumnName="LastCodeSent" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="AppId" ColumnName="AppId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PricingPlans">
+      <EntityTypeMapping TypeName="companyZITSModel.PricingPlan">
+        <MappingFragment StoreEntitySet="PricingPlans">
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="LicenseTypeName" ColumnName="LicenseTypeName" />
+          <ScalarProperty Name="LicenseTypeId" ColumnName="LicenseTypeId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProductImages">
+      <EntityTypeMapping TypeName="companyZITSModel.ProductImage">
+        <MappingFragment StoreEntitySet="ProductImages">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProductRatings">
+      <EntityTypeMapping TypeName="companyZITSModel.ProductRating">
+        <MappingFragment StoreEntitySet="ProductRatings">
+          <ScalarProperty Name="Rating" ColumnName="Rating" />
+          <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Products">
+      <EntityTypeMapping TypeName="companyZITSModel.Product">
+        <MappingFragment StoreEntitySet="Products">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="IsValid" ColumnName="IsValid" />
+          <ScalarProperty Name="IsNewArrival" ColumnName="IsNewArrival" />
+          <ScalarProperty Name="IsBestSeller" ColumnName="IsBestSeller" />
+          <ScalarProperty Name="IsOffer" ColumnName="IsOffer" />
+          <ScalarProperty Name="NewPrice" ColumnName="NewPrice" />
+          <ScalarProperty Name="OldPrice" ColumnName="OldPrice" />
+          <ScalarProperty Name="CountryId" ColumnName="CountryId" />
+          <ScalarProperty Name="ModelName" ColumnName="ModelName" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="StatusId" ColumnName="StatusId" />
+          <ScalarProperty Name="CategoryId" ColumnName="CategoryId" />
+          <ScalarProperty Name="BrandId" ColumnName="BrandId" />
+          <ScalarProperty Name="Specfication_En" ColumnName="Specfication_En" />
+          <ScalarProperty Name="Specfication_Ar" ColumnName="Specfication_Ar" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProductStatus">
+      <EntityTypeMapping TypeName="companyZITSModel.ProductStatu">
+        <MappingFragment StoreEntitySet="ProductStatus">
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProgramActivities">
+      <EntityTypeMapping TypeName="companyZITSModel.ProgramActivity">
+        <MappingFragment StoreEntitySet="ProgramActivities">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="ProgramId" ColumnName="ProgramId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProgramFeatures">
+      <EntityTypeMapping TypeName="companyZITSModel.ProgramFeature">
+        <MappingFragment StoreEntitySet="ProgramFeatures">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="ProgramId" ColumnName="ProgramId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProgramPhotos">
+      <EntityTypeMapping TypeName="companyZITSModel.ProgramPhoto">
+        <MappingFragment StoreEntitySet="ProgramPhotos">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="ProgramId" ColumnName="ProgramId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Reviews">
+      <EntityTypeMapping TypeName="companyZITSModel.Review">
+        <MappingFragment StoreEntitySet="Reviews">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertDate" ColumnName="InsertDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="SoftwareName" ColumnName="SoftwareName" />
+          <ScalarProperty Name="ActivityType" ColumnName="ActivityType" />
+          <ScalarProperty Name="ClientAddress" ColumnName="ClientAddress" />
+          <ScalarProperty Name="ClientName" ColumnName="ClientName" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Screens">
+      <EntityTypeMapping TypeName="companyZITSModel.Screen">
+        <MappingFragment StoreEntitySet="Screens">
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SubscriptionRequests">
+      <EntityTypeMapping TypeName="companyZITSModel.SubscriptionRequest">
+        <MappingFragment StoreEntitySet="SubscriptionRequests">
+          <ScalarProperty Name="CreatedAt" ColumnName="CreatedAt" />
+          <ScalarProperty Name="StatusId" ColumnName="StatusId" />
+          <ScalarProperty Name="PricingId" ColumnName="PricingId" />
+          <ScalarProperty Name="LicenseTypeId" ColumnName="LicenseTypeId" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="RequestId" ColumnName="RequestId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SupportComplaintImages">
+      <EntityTypeMapping TypeName="companyZITSModel.SupportComplaintImage">
+        <MappingFragment StoreEntitySet="SupportComplaintImages">
+          <ScalarProperty Name="ImageURL" ColumnName="ImageURL" />
+          <ScalarProperty Name="ComplaintId" ColumnName="ComplaintId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SupportComplaints">
+      <EntityTypeMapping TypeName="companyZITSModel.SupportComplaint">
+        <MappingFragment StoreEntitySet="SupportComplaints">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="Date" ColumnName="Date" />
+          <ScalarProperty Name="Discription" ColumnName="Discription" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="ComplaintStatusId" ColumnName="ComplaintStatusId" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="sysdiagrams">
+      <EntityTypeMapping TypeName="companyZITSModel.sysdiagram">
+        <MappingFragment StoreEntitySet="sysdiagrams">
+          <ScalarProperty Name="definition" ColumnName="definition" />
+          <ScalarProperty Name="version" ColumnName="version" />
+          <ScalarProperty Name="diagram_id" ColumnName="diagram_id" />
+          <ScalarProperty Name="principal_id" ColumnName="principal_id" />
+          <ScalarProperty Name="name" ColumnName="name" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SystemImages">
+      <EntityTypeMapping TypeName="companyZITSModel.SystemImage">
+        <MappingFragment StoreEntitySet="SystemImages">
+          <ScalarProperty Name="KeyWords_en" ColumnName="KeyWords_en" />
+          <ScalarProperty Name="Keywords_ar" ColumnName="Keywords_ar" />
+          <ScalarProperty Name="FolderName" ColumnName="FolderName" />
+          <ScalarProperty Name="ImagePath" ColumnName="ImagePath" />
+          <ScalarProperty Name="ItemCategoryName_en" ColumnName="ItemCategoryName_en" />
+          <ScalarProperty Name="ItemCategoryName_ar" ColumnName="ItemCategoryName_ar" />
+          <ScalarProperty Name="ItemName_en" ColumnName="ItemName_en" />
+          <ScalarProperty Name="ItemName_ar" ColumnName="ItemName_ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UPFavorites">
+      <EntityTypeMapping TypeName="companyZITSModel.UPFavorite">
+        <MappingFragment StoreEntitySet="UPFavorites">
+          <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UserCartItems">
+      <EntityTypeMapping TypeName="companyZITSModel.UserCartItem">
+        <MappingFragment StoreEntitySet="UserCartItems">
+          <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+          <ScalarProperty Name="PackageId" ColumnName="PackageId" />
+          <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UserDevices">
+      <EntityTypeMapping TypeName="companyZITSModel.UserDevice">
+        <MappingFragment StoreEntitySet="UserDevices">
+          <ScalarProperty Name="AppId" ColumnName="AppId" />
+          <ScalarProperty Name="IsLogin" ColumnName="IsLogin" />
+          <ScalarProperty Name="LastLoginTime" ColumnName="LastLoginTime" />
+          <ScalarProperty Name="FCM" ColumnName="FCM" />
+          <ScalarProperty Name="DeviceType" ColumnName="DeviceType" />
+          <ScalarProperty Name="DeviceName" ColumnName="DeviceName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UserPerms">
+      <EntityTypeMapping TypeName="companyZITSModel.UserPerm">
+        <MappingFragment StoreEntitySet="UserPerms">
+          <ScalarProperty Name="Print" ColumnName="Print" />
+          <ScalarProperty Name="Delete" ColumnName="Delete" />
+          <ScalarProperty Name="Update" ColumnName="Update" />
+          <ScalarProperty Name="Insert" ColumnName="Insert" />
+          <ScalarProperty Name="Read" ColumnName="Read" />
+          <ScalarProperty Name="Open" ColumnName="Open" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Users">
+      <EntityTypeMapping TypeName="companyZITSModel.User">
+        <MappingFragment StoreEntitySet="Users">
+          <ScalarProperty Name="AppId" ColumnName="AppId" />
+          <ScalarProperty Name="InsertDate" ColumnName="InsertDate" />
+          <ScalarProperty Name="IsNotifyforWattsApp" ColumnName="IsNotifyforWattsApp" />
+          <ScalarProperty Name="KeySystem" ColumnName="KeySystem" />
+          <ScalarProperty Name="BusinessOwner" ColumnName="BusinessOwner" />
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="RelatedClientId" ColumnName="RelatedClientId" />
+          <ScalarProperty Name="IsInTop" ColumnName="IsInTop" />
+          <ScalarProperty Name="IsAdmin" ColumnName="IsAdmin" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="RefreshTokenExpiryTime" ColumnName="RefreshTokenExpiryTime" />
+          <ScalarProperty Name="RefreshToken" ColumnName="RefreshToken" />
+          <ScalarProperty Name="DefaultLang" ColumnName="DefaultLang" />
+          <ScalarProperty Name="Password" ColumnName="Password" />
+          <ScalarProperty Name="Mobile2" ColumnName="Mobile2" />
+          <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Username" ColumnName="Username" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserTypeId" ColumnName="UserTypeId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UsersAddresses">
+      <EntityTypeMapping TypeName="companyZITSModel.UsersAddress">
+        <MappingFragment StoreEntitySet="UsersAddress">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+          <ScalarProperty Name="GovernmentId" ColumnName="GovernmentId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UsersLocations">
+      <EntityTypeMapping TypeName="companyZITSModel.UsersLocation">
+        <MappingFragment StoreEntitySet="UsersLocations">
+          <ScalarProperty Name="LastUpdated" ColumnName="LastUpdated" />
+          <ScalarProperty Name="Longitude" ColumnName="Longitude" />
+          <ScalarProperty Name="Latitude" ColumnName="Latitude" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UserTypes">
+      <EntityTypeMapping TypeName="companyZITSModel.UserType">
+        <MappingFragment StoreEntitySet="UserTypes">
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="WorkingHours">
+      <EntityTypeMapping TypeName="companyZITSModel.WorkingHour">
+        <MappingFragment StoreEntitySet="WorkingHours">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="ToHour" ColumnName="ToHour" />
+          <ScalarProperty Name="FromHour" ColumnName="FromHour" />
+          <ScalarProperty Name="Day_En" ColumnName="Day_En" />
+          <ScalarProperty Name="Day_Ar" ColumnName="Day_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="OurNumbers">
+      <EntityTypeMapping TypeName="companyZITSModel.OurNumber">
+        <MappingFragment StoreEntitySet="OurNumbers">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PaymentStatus">
+      <EntityTypeMapping TypeName="companyZITSModel.PaymentStatu">
+        <MappingFragment StoreEntitySet="PaymentStatus">
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ActiveSubscriptionsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.ActiveSubscriptionsView">
+        <MappingFragment StoreEntitySet="ActiveSubscriptionsView">
+          <ScalarProperty Name="CreatedAt" ColumnName="CreatedAt" />
+          <ScalarProperty Name="EndDate" ColumnName="EndDate" />
+          <ScalarProperty Name="StartDate" ColumnName="StartDate" />
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="LicenseTypeName" ColumnName="LicenseTypeName" />
+          <ScalarProperty Name="PricingId" ColumnName="PricingId" />
+          <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ArticleFavoritesViews">
+      <EntityTypeMapping TypeName="companyZITSModel.ArticleFavoritesView">
+        <MappingFragment StoreEntitySet="ArticleFavoritesView">
+          <ScalarProperty Name="Creator" ColumnName="Creator" />
+          <ScalarProperty Name="CreationDate" ColumnName="CreationDate" />
+          <ScalarProperty Name="Discription_En" ColumnName="Discription_En" />
+          <ScalarProperty Name="Discription_Ar" ColumnName="Discription_Ar" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title_Ar" ColumnName="Title_Ar" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="ArticleId" ColumnName="ArticleId" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ArticlePhotosViews">
+      <EntityTypeMapping TypeName="companyZITSModel.ArticlePhotosView">
+        <MappingFragment StoreEntitySet="ArticlePhotosView">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserName" ColumnName="LastModifiedUserName" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserName" ColumnName="InsertedUserName" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Creator" ColumnName="Creator" />
+          <ScalarProperty Name="CreationDate" ColumnName="CreationDate" />
+          <ScalarProperty Name="Discription_En" ColumnName="Discription_En" />
+          <ScalarProperty Name="Discription_Ar" ColumnName="Discription_Ar" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title_Ar" ColumnName="Title_Ar" />
+          <ScalarProperty Name="ArticleId" ColumnName="ArticleId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ArticleViews">
+      <EntityTypeMapping TypeName="companyZITSModel.ArticleView">
+        <MappingFragment StoreEntitySet="ArticleView">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserName" ColumnName="LastModifiedUserName" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserName" ColumnName="InsertedUserName" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="IsArabic" ColumnName="IsArabic" />
+          <ScalarProperty Name="IsInTop" ColumnName="IsInTop" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="ViewsCount" ColumnName="ViewsCount" />
+          <ScalarProperty Name="Creator" ColumnName="Creator" />
+          <ScalarProperty Name="CreationDate" ColumnName="CreationDate" />
+          <ScalarProperty Name="Discription_En" ColumnName="Discription_En" />
+          <ScalarProperty Name="Discription_Ar" ColumnName="Discription_Ar" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title_Ar" ColumnName="Title_Ar" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="BrandsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.BrandsView">
+        <MappingFragment StoreEntitySet="BrandsView">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="LastModifiedUserName" ColumnName="LastModifiedUserName" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedUserName" ColumnName="InsertedUserName" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CartMenusViews">
+      <EntityTypeMapping TypeName="companyZITSModel.CartMenusView">
+        <MappingFragment StoreEntitySet="CartMenusView">
+          <ScalarProperty Name="IsFavorite" ColumnName="IsFavorite" />
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="StatusOpen" ColumnName="StatusOpen" />
+          <ScalarProperty Name="IsOpen" ColumnName="IsOpen" />
+          <ScalarProperty Name="OrderConditions_En" ColumnName="OrderConditions_En" />
+          <ScalarProperty Name="OrderConditions_Ar" ColumnName="OrderConditions_Ar" />
+          <ScalarProperty Name="OrderConditionId" ColumnName="OrderConditionId" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="ClientName_En" ColumnName="ClientName_En" />
+          <ScalarProperty Name="ClientName" ColumnName="ClientName" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="Total" ColumnName="Total" />
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="ProductPriceId" ColumnName="ProductPriceId" />
+          <ScalarProperty Name="Description_En" ColumnName="Description_En" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="IsHidden" ColumnName="IsHidden" />
+          <ScalarProperty Name="ProductName_En" ColumnName="ProductName_En" />
+          <ScalarProperty Name="ProductName" ColumnName="ProductName" />
+          <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+          <ScalarProperty Name="UserClientName" ColumnName="UserClientName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="ParentId" ColumnName="ParentId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CategoriesViews">
+      <EntityTypeMapping TypeName="companyZITSModel.CategoriesView">
+        <MappingFragment StoreEntitySet="CategoriesView">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserName" ColumnName="LastModifiedUserName" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserName" ColumnName="InsertedUserName" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="IsInTop5" ColumnName="IsInTop5" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Name_EN" ColumnName="Name_EN" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ClientsMenusViews">
+      <EntityTypeMapping TypeName="companyZITSModel.ClientsMenusView">
+        <MappingFragment StoreEntitySet="ClientsMenusView">
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="StatusOpen" ColumnName="StatusOpen" />
+          <ScalarProperty Name="IsOpen" ColumnName="IsOpen" />
+          <ScalarProperty Name="IsVisable" ColumnName="IsVisable" />
+          <ScalarProperty Name="ToTime" ColumnName="ToTime" />
+          <ScalarProperty Name="FromTime" ColumnName="FromTime" />
+          <ScalarProperty Name="IsSponser" ColumnName="IsSponser" />
+          <ScalarProperty Name="VisitsCount" ColumnName="VisitsCount" />
+          <ScalarProperty Name="Longitude" ColumnName="Longitude" />
+          <ScalarProperty Name="Latitude" ColumnName="Latitude" />
+          <ScalarProperty Name="HasNoImage" ColumnName="HasNoImage" />
+          <ScalarProperty Name="QRCodePath" ColumnName="QRCodePath" />
+          <ScalarProperty Name="CoverURL" ColumnName="CoverURL" />
+          <ScalarProperty Name="LogoURL" ColumnName="LogoURL" />
+          <ScalarProperty Name="PdfURL" ColumnName="PdfURL" />
+          <ScalarProperty Name="Notes" ColumnName="Notes" />
+          <ScalarProperty Name="ExpireDate" ColumnName="ExpireDate" />
+          <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+          <ScalarProperty Name="FieldImageUrl" ColumnName="FieldImageUrl" />
+          <ScalarProperty Name="Field_En" ColumnName="Field_En" />
+          <ScalarProperty Name="Field_Ar" ColumnName="Field_Ar" />
+          <ScalarProperty Name="FieldId" ColumnName="FieldId" />
+          <ScalarProperty Name="Address_En" ColumnName="Address_En" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="City_En" ColumnName="City_En" />
+          <ScalarProperty Name="City_Ar" ColumnName="City_Ar" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+          <ScalarProperty Name="Government_En" ColumnName="Government_En" />
+          <ScalarProperty Name="Government_Ar" ColumnName="Government_Ar" />
+          <ScalarProperty Name="GovernmentId" ColumnName="GovernmentId" />
+          <ScalarProperty Name="OrderConditions_En" ColumnName="OrderConditions_En" />
+          <ScalarProperty Name="OrderConditions_Ar" ColumnName="OrderConditions_Ar" />
+          <ScalarProperty Name="OrderConditionId" ColumnName="OrderConditionId" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="ClientName_En" ColumnName="ClientName_En" />
+          <ScalarProperty Name="ClientName" ColumnName="ClientName" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="No" ColumnName="No" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ClientsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.ClientsView">
+        <MappingFragment StoreEntitySet="ClientsView">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertDate" ColumnName="InsertDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="JobTitle_En" ColumnName="JobTitle_En" />
+          <ScalarProperty Name="JobTitle_Ar" ColumnName="JobTitle_Ar" />
+          <ScalarProperty Name="ActivityName" ColumnName="ActivityName" />
+          <ScalarProperty Name="CompanyName" ColumnName="CompanyName" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ContactUsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.ContactUsView">
+        <MappingFragment StoreEntitySet="ContactUsView">
+          <ScalarProperty Name="Message" ColumnName="Message" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="id" ColumnName="id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CurrentServicesViews">
+      <EntityTypeMapping TypeName="companyZITSModel.CurrentServicesView">
+        <MappingFragment StoreEntitySet="CurrentServicesView">
+          <ScalarProperty Name="Url" ColumnName="Url" />
+          <ScalarProperty Name="IconUrl" ColumnName="IconUrl" />
+          <ScalarProperty Name="SubTitle_Ar" ColumnName="SubTitle_Ar" />
+          <ScalarProperty Name="SubTitle_En" ColumnName="SubTitle_En" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title_Ar" ColumnName="Title_Ar" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DeliveryMenViews">
+      <EntityTypeMapping TypeName="companyZITSModel.DeliveryMenView">
+        <MappingFragment StoreEntitySet="DeliveryMenView">
+          <ScalarProperty Name="Longitude" ColumnName="Longitude" />
+          <ScalarProperty Name="Latitude" ColumnName="Latitude" />
+          <ScalarProperty Name="GuaranteeFormLocation" ColumnName="GuaranteeFormLocation" />
+          <ScalarProperty Name="GuaranteeFormURL" ColumnName="GuaranteeFormURL" />
+          <ScalarProperty Name="ResponsibilityFormURL" ColumnName="ResponsibilityFormURL" />
+          <ScalarProperty Name="CriminalRecordURL" ColumnName="CriminalRecordURL" />
+          <ScalarProperty Name="VehicleLicenseURL" ColumnName="VehicleLicenseURL" />
+          <ScalarProperty Name="VehicleNumber" ColumnName="VehicleNumber" />
+          <ScalarProperty Name="DrivingLicenseURL" ColumnName="DrivingLicenseURL" />
+          <ScalarProperty Name="DrivingLicenseNumber" ColumnName="DrivingLicenseNumber" />
+          <ScalarProperty Name="NationalIdURL" ColumnName="NationalIdURL" />
+          <ScalarProperty Name="NationalId" ColumnName="NationalId" />
+          <ScalarProperty Name="DeliveryStatusEn" ColumnName="DeliveryStatusEn" />
+          <ScalarProperty Name="DeliveryStatusAr" ColumnName="DeliveryStatusAr" />
+          <ScalarProperty Name="StatusId" ColumnName="StatusId" />
+          <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Username" ColumnName="Username" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DemoRequestsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.DemoRequestsView">
+        <MappingFragment StoreEntitySet="DemoRequestsView">
+          <ScalarProperty Name="IsDone" ColumnName="IsDone" />
+          <ScalarProperty Name="CompanyName" ColumnName="CompanyName" />
+          <ScalarProperty Name="ActivityType" ColumnName="ActivityType" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="EMRatesViews">
+      <EntityTypeMapping TypeName="companyZITSModel.EMRatesView">
+        <MappingFragment StoreEntitySet="EMRatesView">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="Comment" ColumnName="Comment" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="EMSponseredViews">
+      <EntityTypeMapping TypeName="companyZITSModel.EMSponseredView">
+        <MappingFragment StoreEntitySet="EMSponseredView">
+          <ScalarProperty Name="StatusOpen" ColumnName="StatusOpen" />
+          <ScalarProperty Name="IsOpen" ColumnName="IsOpen" />
+          <ScalarProperty Name="IsVisable" ColumnName="IsVisable" />
+          <ScalarProperty Name="Longitude" ColumnName="Longitude" />
+          <ScalarProperty Name="Latitude" ColumnName="Latitude" />
+          <ScalarProperty Name="ToTime" ColumnName="ToTime" />
+          <ScalarProperty Name="FromTime" ColumnName="FromTime" />
+          <ScalarProperty Name="IsSponser" ColumnName="IsSponser" />
+          <ScalarProperty Name="VisitsCount" ColumnName="VisitsCount" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="LogoURL" ColumnName="LogoURL" />
+          <ScalarProperty Name="PdfURL" ColumnName="PdfURL" />
+          <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="FieldImageUrl" ColumnName="FieldImageUrl" />
+          <ScalarProperty Name="Field_En" ColumnName="Field_En" />
+          <ScalarProperty Name="Field_Ar" ColumnName="Field_Ar" />
+          <ScalarProperty Name="FieldId" ColumnName="FieldId" />
+          <ScalarProperty Name="City_En" ColumnName="City_En" />
+          <ScalarProperty Name="City_Ar" ColumnName="City_Ar" />
+          <ScalarProperty Name="Address_En" ColumnName="Address_En" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+          <ScalarProperty Name="Government_En" ColumnName="Government_En" />
+          <ScalarProperty Name="Government_Ar" ColumnName="Government_Ar" />
+          <ScalarProperty Name="GovernmentId" ColumnName="GovernmentId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="ClientName_En" ColumnName="ClientName_En" />
+          <ScalarProperty Name="ClientName" ColumnName="ClientName" />
+          <ScalarProperty Name="CollectedValue" ColumnName="CollectedValue" />
+          <ScalarProperty Name="DayCost" ColumnName="DayCost" />
+          <ScalarProperty Name="Cost" ColumnName="Cost" />
+          <ScalarProperty Name="IsActive" ColumnName="IsActive" />
+          <ScalarProperty Name="EndDate" ColumnName="EndDate" />
+          <ScalarProperty Name="StartDate" ColumnName="StartDate" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="EMenuId" ColumnName="EMenuId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="HWWSectionsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.HWWSectionsView">
+        <MappingFragment StoreEntitySet="HWWSectionsView">
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="LastModifiedUserName" ColumnName="LastModifiedUserName" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="InsertedUserName" ColumnName="InsertedUserName" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Discription_En" ColumnName="Discription_En" />
+          <ScalarProperty Name="Discription_Ar" ColumnName="Discription_Ar" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title_Ar" ColumnName="Title_Ar" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="LandSectionPhotoViews">
+      <EntityTypeMapping TypeName="companyZITSModel.LandSectionPhotoView">
+        <MappingFragment StoreEntitySet="LandSectionPhotoView">
+          <ScalarProperty Name="PhotoUrl" ColumnName="PhotoUrl" />
+          <ScalarProperty Name="SubTitle_En" ColumnName="SubTitle_En" />
+          <ScalarProperty Name="SubTitle_Ar" ColumnName="SubTitle_Ar" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title_Ar" ColumnName="Title_Ar" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenuMainCategoriesViews">
+      <EntityTypeMapping TypeName="companyZITSModel.MenuMainCategoriesView">
+        <MappingFragment StoreEntitySet="MenuMainCategoriesView">
+          <ScalarProperty Name="CatOrder" ColumnName="CatOrder" />
+          <ScalarProperty Name="Description_En" ColumnName="Description_En" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="MenuMainCategoryName_En" ColumnName="MenuMainCategoryName_En" />
+          <ScalarProperty Name="MenuMainCategoryName" ColumnName="MenuMainCategoryName" />
+          <ScalarProperty Name="ClientName_En" ColumnName="ClientName_En" />
+          <ScalarProperty Name="ClientName" ColumnName="ClientName" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="No" ColumnName="No" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenuProductPricesViews">
+      <EntityTypeMapping TypeName="companyZITSModel.MenuProductPricesView">
+        <MappingFragment StoreEntitySet="MenuProductPricesView">
+          <ScalarProperty Name="OneClickParentId" ColumnName="OneClickParentId" />
+          <ScalarProperty Name="OneClickProductId" ColumnName="OneClickProductId" />
+          <ScalarProperty Name="OldPrice" ColumnName="OldPrice" />
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="DiscountPercentage" ColumnName="DiscountPercentage" />
+          <ScalarProperty Name="ToTime" ColumnName="ToTime" />
+          <ScalarProperty Name="FromTime" ColumnName="FromTime" />
+          <ScalarProperty Name="IsOffer" ColumnName="IsOffer" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="MenuProductId" ColumnName="MenuProductId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenuProductsFavoritesViews">
+      <EntityTypeMapping TypeName="companyZITSModel.MenuProductsFavoritesView">
+        <MappingFragment StoreEntitySet="MenuProductsFavoritesView">
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="MenuProductPricesId" ColumnName="MenuProductPricesId" />
+          <ScalarProperty Name="HaveMoreInfo" ColumnName="HaveMoreInfo" />
+          <ScalarProperty Name="Description_En" ColumnName="Description_En" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="ToTime" ColumnName="ToTime" />
+          <ScalarProperty Name="FromTime" ColumnName="FromTime" />
+          <ScalarProperty Name="IsOffer" ColumnName="IsOffer" />
+          <ScalarProperty Name="DiscountPercentage" ColumnName="DiscountPercentage" />
+          <ScalarProperty Name="OldPrice" ColumnName="OldPrice" />
+          <ScalarProperty Name="ProductPrice" ColumnName="ProductPrice" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="ClientName_En" ColumnName="ClientName_En" />
+          <ScalarProperty Name="ClientName" ColumnName="ClientName" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="ProductName_En" ColumnName="ProductName_En" />
+          <ScalarProperty Name="ProductName" ColumnName="ProductName" />
+          <ScalarProperty Name="MenuProductId" ColumnName="MenuProductId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenuProductsOffersViews">
+      <EntityTypeMapping TypeName="companyZITSModel.MenuProductsOffersView">
+        <MappingFragment StoreEntitySet="MenuProductsOffersView">
+          <ScalarProperty Name="IsOfferProductPrice" ColumnName="IsOfferProductPrice" />
+          <ScalarProperty Name="IsOffer" ColumnName="IsOffer" />
+          <ScalarProperty Name="IsOpen" ColumnName="IsOpen" />
+          <ScalarProperty Name="IsHidden" ColumnName="IsHidden" />
+          <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="ToTime" ColumnName="ToTime" />
+          <ScalarProperty Name="FromTime" ColumnName="FromTime" />
+          <ScalarProperty Name="NewPrice" ColumnName="NewPrice" />
+          <ScalarProperty Name="OldPrice" ColumnName="OldPrice" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Description_En" ColumnName="Description_En" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="MenuSubCategoryId" ColumnName="MenuSubCategoryId" />
+          <ScalarProperty Name="HaveMoreInfo" ColumnName="HaveMoreInfo" />
+          <ScalarProperty Name="ClientName_En" ColumnName="ClientName_En" />
+          <ScalarProperty Name="ClientName" ColumnName="ClientName" />
+          <ScalarProperty Name="Longitude" ColumnName="Longitude" />
+          <ScalarProperty Name="Latitude" ColumnName="Latitude" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="MenuCategoryId" ColumnName="MenuCategoryId" />
+          <ScalarProperty Name="Discount" ColumnName="Discount" />
+          <ScalarProperty Name="ProductName_En" ColumnName="ProductName_En" />
+          <ScalarProperty Name="ProductName" ColumnName="ProductName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenuProductsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.MenuProductsView">
+        <MappingFragment StoreEntitySet="MenuProductsView">
+          <ScalarProperty Name="ProductAppearanceCount" ColumnName="ProductAppearanceCount" />
+          <ScalarProperty Name="StatusOpen" ColumnName="StatusOpen" />
+          <ScalarProperty Name="ToTimeMenu" ColumnName="ToTimeMenu" />
+          <ScalarProperty Name="FromTimeMenu" ColumnName="FromTimeMenu" />
+          <ScalarProperty Name="IsOpen" ColumnName="IsOpen" />
+          <ScalarProperty Name="ProductIsHidden" ColumnName="ProductIsHidden" />
+          <ScalarProperty Name="IsHidden" ColumnName="IsHidden" />
+          <ScalarProperty Name="DiscountPercentage" ColumnName="DiscountPercentage" />
+          <ScalarProperty Name="ToTime" ColumnName="ToTime" />
+          <ScalarProperty Name="FromTime" ColumnName="FromTime" />
+          <ScalarProperty Name="IsOfferProductPrice" ColumnName="IsOfferProductPrice" />
+          <ScalarProperty Name="IsOffer" ColumnName="IsOffer" />
+          <ScalarProperty Name="HaveMoreInfo" ColumnName="HaveMoreInfo" />
+          <ScalarProperty Name="Description_En" ColumnName="Description_En" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="OldPrice" ColumnName="OldPrice" />
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="MenuSubCategoryName_En" ColumnName="MenuSubCategoryName_En" />
+          <ScalarProperty Name="MenuSubCategoryName" ColumnName="MenuSubCategoryName" />
+          <ScalarProperty Name="MenuSubCategoryId" ColumnName="MenuSubCategoryId" />
+          <ScalarProperty Name="MenuCategoryName_En" ColumnName="MenuCategoryName_En" />
+          <ScalarProperty Name="MenuCategoryName" ColumnName="MenuCategoryName" />
+          <ScalarProperty Name="MenuCategoryId" ColumnName="MenuCategoryId" />
+          <ScalarProperty Name="ProductName_En" ColumnName="ProductName_En" />
+          <ScalarProperty Name="ProductName" ColumnName="ProductName" />
+          <ScalarProperty Name="Longitude" ColumnName="Longitude" />
+          <ScalarProperty Name="Latitude" ColumnName="Latitude" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="ClientName_En" ColumnName="ClientName_En" />
+          <ScalarProperty Name="ClientName" ColumnName="ClientName" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="No" ColumnName="No" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenusOrdersDetailsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.MenusOrdersDetailsView">
+        <MappingFragment StoreEntitySet="MenusOrdersDetailsView">
+          <ScalarProperty Name="IsRecieved" ColumnName="IsRecieved" />
+          <ScalarProperty Name="OrderDate" ColumnName="OrderDate" />
+          <ScalarProperty Name="OrderTotal" ColumnName="OrderTotal" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="ClientName_En" ColumnName="ClientName_En" />
+          <ScalarProperty Name="ClientName" ColumnName="ClientName" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="HaveMoreInfo" ColumnName="HaveMoreInfo" />
+          <ScalarProperty Name="Description_En" ColumnName="Description_En" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="ProductPrice" ColumnName="ProductPrice" />
+          <ScalarProperty Name="MenuSubCategoryId" ColumnName="MenuSubCategoryId" />
+          <ScalarProperty Name="MenuCategoryId" ColumnName="MenuCategoryId" />
+          <ScalarProperty Name="Total" ColumnName="Total" />
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="ProductPriceId" ColumnName="ProductPriceId" />
+          <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+          <ScalarProperty Name="MenuOrderId" ColumnName="MenuOrderId" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="ParentId" ColumnName="ParentId" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="ItemId" ColumnName="ItemId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenusOrdersViews">
+      <EntityTypeMapping TypeName="companyZITSModel.MenusOrdersView">
+        <MappingFragment StoreEntitySet="MenusOrdersView">
+          <ScalarProperty Name="HallNumber" ColumnName="HallNumber" />
+          <ScalarProperty Name="Notes" ColumnName="Notes" />
+          <ScalarProperty Name="OrderTypeId" ColumnName="OrderTypeId" />
+          <ScalarProperty Name="DeliveryService" ColumnName="DeliveryService" />
+          <ScalarProperty Name="TableNumber" ColumnName="TableNumber" />
+          <ScalarProperty Name="CarNo" ColumnName="CarNo" />
+          <ScalarProperty Name="CarType" ColumnName="CarType" />
+          <ScalarProperty Name="CarColor" ColumnName="CarColor" />
+          <ScalarProperty Name="IsCancel" ColumnName="IsCancel" />
+          <ScalarProperty Name="SerialOrder" ColumnName="SerialOrder" />
+          <ScalarProperty Name="CurrentStatusTime" ColumnName="CurrentStatusTime" />
+          <ScalarProperty Name="OrderStatusName_En" ColumnName="OrderStatusName_En" />
+          <ScalarProperty Name="OrderStatusName_Ar" ColumnName="OrderStatusName_Ar" />
+          <ScalarProperty Name="OrderStatusId" ColumnName="OrderStatusId" />
+          <ScalarProperty Name="IsDelivery" ColumnName="IsDelivery" />
+          <ScalarProperty Name="RefuseReason" ColumnName="RefuseReason" />
+          <ScalarProperty Name="IsCompleted" ColumnName="IsCompleted" />
+          <ScalarProperty Name="IsRecieved" ColumnName="IsRecieved" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="City_En" ColumnName="City_En" />
+          <ScalarProperty Name="City_Ar" ColumnName="City_Ar" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+          <ScalarProperty Name="Government_En" ColumnName="Government_En" />
+          <ScalarProperty Name="Government_Ar" ColumnName="Government_Ar" />
+          <ScalarProperty Name="GovernmentId" ColumnName="GovernmentId" />
+          <ScalarProperty Name="AddressId" ColumnName="AddressId" />
+          <ScalarProperty Name="Mobile2" ColumnName="Mobile2" />
+          <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+          <ScalarProperty Name="OrderDate" ColumnName="OrderDate" />
+          <ScalarProperty Name="OrderTotal" ColumnName="OrderTotal" />
+          <ScalarProperty Name="LogoURL" ColumnName="LogoURL" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="ClientName_En" ColumnName="ClientName_En" />
+          <ScalarProperty Name="ClientName" ColumnName="ClientName" />
+          <ScalarProperty Name="MenuSerial" ColumnName="MenuSerial" />
+          <ScalarProperty Name="ClientMenuUserId" ColumnName="ClientMenuUserId" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenuSubCategoriesViews">
+      <EntityTypeMapping TypeName="companyZITSModel.MenuSubCategoriesView">
+        <MappingFragment StoreEntitySet="MenuSubCategoriesView">
+          <ScalarProperty Name="Description_En" ColumnName="Description_En" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="CatOrder" ColumnName="CatOrder" />
+          <ScalarProperty Name="MenuCategoryName_En" ColumnName="MenuCategoryName_En" />
+          <ScalarProperty Name="MenuCategoryName" ColumnName="MenuCategoryName" />
+          <ScalarProperty Name="MenuCategoryId" ColumnName="MenuCategoryId" />
+          <ScalarProperty Name="ClientName_En" ColumnName="ClientName_En" />
+          <ScalarProperty Name="ClientName" ColumnName="ClientName" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="MenuSubCategoryName_En" ColumnName="MenuSubCategoryName_En" />
+          <ScalarProperty Name="MenuSubCategoryName" ColumnName="MenuSubCategoryName" />
+          <ScalarProperty Name="No" ColumnName="No" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MenuVisitsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.MenuVisitsView">
+        <MappingFragment StoreEntitySet="MenuVisitsView">
+          <ScalarProperty Name="VisitDate" ColumnName="VisitDate" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="No" ColumnName="No" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="NotificationsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.NotificationsView">
+        <MappingFragment StoreEntitySet="NotificationsView">
+          <ScalarProperty Name="IsReaded" ColumnName="IsReaded" />
+          <ScalarProperty Name="JOString" ColumnName="JOString" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="OrderSerial" ColumnName="OrderSerial" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="OrderId" ColumnName="OrderId" />
+          <ScalarProperty Name="ScreenId" ColumnName="ScreenId" />
+          <ScalarProperty Name="Photo" ColumnName="Photo" />
+          <ScalarProperty Name="Date" ColumnName="Date" />
+          <ScalarProperty Name="Description_En" ColumnName="Description_En" />
+          <ScalarProperty Name="Description_Ar" ColumnName="Description_Ar" />
+          <ScalarProperty Name="Title_En" ColumnName="Title_En" />
+          <ScalarProperty Name="Title_Ar" ColumnName="Title_Ar" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="OrderDetailsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.OrderDetailsView">
+        <MappingFragment StoreEntitySet="OrderDetailsView">
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="TotalPrice" ColumnName="TotalPrice" />
+          <ScalarProperty Name="UnitPrice" ColumnName="UnitPrice" />
+          <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+          <ScalarProperty Name="DeliveryDate" ColumnName="DeliveryDate" />
+          <ScalarProperty Name="OrderDate" ColumnName="OrderDate" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="OrderId" ColumnName="OrderId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="OrdersViews">
+      <EntityTypeMapping TypeName="companyZITSModel.OrdersView">
+        <MappingFragment StoreEntitySet="OrdersView">
+          <ScalarProperty Name="SendToCS" ColumnName="SendToCS" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="CityName_En" ColumnName="CityName_En" />
+          <ScalarProperty Name="CitiyName_Ar" ColumnName="CitiyName_Ar" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+          <ScalarProperty Name="GovernmentName_En" ColumnName="GovernmentName_En" />
+          <ScalarProperty Name="GovernmentName_Ar" ColumnName="GovernmentName_Ar" />
+          <ScalarProperty Name="GovernmentId" ColumnName="GovernmentId" />
+          <ScalarProperty Name="Notes" ColumnName="Notes" />
+          <ScalarProperty Name="DeliveryDate" ColumnName="DeliveryDate" />
+          <ScalarProperty Name="TotalAmount" ColumnName="TotalAmount" />
+          <ScalarProperty Name="Discount" ColumnName="Discount" />
+          <ScalarProperty Name="ClientMobile2" ColumnName="ClientMobile2" />
+          <ScalarProperty Name="ClientMobile1" ColumnName="ClientMobile1" />
+          <ScalarProperty Name="ClientPhone" ColumnName="ClientPhone" />
+          <ScalarProperty Name="OrderDate" ColumnName="OrderDate" />
+          <ScalarProperty Name="Status_En" ColumnName="Status_En" />
+          <ScalarProperty Name="Status_Ar" ColumnName="Status_Ar" />
+          <ScalarProperty Name="OrderStutusId" ColumnName="OrderStutusId" />
+          <ScalarProperty Name="OrderCode" ColumnName="OrderCode" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="OurProgramsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.OurProgramsView">
+        <MappingFragment StoreEntitySet="OurProgramsView">
+          <ScalarProperty Name="DownloadLink" ColumnName="DownloadLink" />
+          <ScalarProperty Name="IsInTop" ColumnName="IsInTop" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserName" ColumnName="LastModifiedUserName" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserName" ColumnName="InsertedUserName" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Description2" ColumnName="Description2" />
+          <ScalarProperty Name="Description1" ColumnName="Description1" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="programId" ColumnName="programId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="OurTeamsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.OurTeamsView">
+        <MappingFragment StoreEntitySet="OurTeamsView">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PackageDetailViews">
+      <EntityTypeMapping TypeName="companyZITSModel.PackageDetailView">
+        <MappingFragment StoreEntitySet="PackageDetailView">
+          <ScalarProperty Name="ImageURL" ColumnName="ImageURL" />
+          <ScalarProperty Name="PriceDiff" ColumnName="PriceDiff" />
+          <ScalarProperty Name="Total" ColumnName="Total" />
+          <ScalarProperty Name="Discount" ColumnName="Discount" />
+          <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+          <ScalarProperty Name="ProductPackagePrice" ColumnName="ProductPackagePrice" />
+          <ScalarProperty Name="ProductStandardPrice" ColumnName="ProductStandardPrice" />
+          <ScalarProperty Name="ProductName_En" ColumnName="ProductName_En" />
+          <ScalarProperty Name="ProductName_Ar" ColumnName="ProductName_Ar" />
+          <ScalarProperty Name="PackageName_En" ColumnName="PackageName_En" />
+          <ScalarProperty Name="PackageName_Ar" ColumnName="PackageName_Ar" />
+          <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+          <ScalarProperty Name="PackageId" ColumnName="PackageId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PackagesViews">
+      <EntityTypeMapping TypeName="companyZITSModel.PackagesView">
+        <MappingFragment StoreEntitySet="PackagesView">
+          <ScalarProperty Name="IsValid" ColumnName="IsValid" />
+          <ScalarProperty Name="Final" ColumnName="Final" />
+          <ScalarProperty Name="TotalBeforeDiscount" ColumnName="TotalBeforeDiscount" />
+          <ScalarProperty Name="Discount" ColumnName="Discount" />
+          <ScalarProperty Name="ImageURL" ColumnName="ImageURL" />
+          <ScalarProperty Name="Description_En" ColumnName="Description_En" />
+          <ScalarProperty Name="Description_Ar" ColumnName="Description_Ar" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PaymentsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.PaymentsView">
+        <MappingFragment StoreEntitySet="PaymentsView">
+          <ScalarProperty Name="TransactionID" ColumnName="TransactionID" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="PaymentDate" ColumnName="PaymentDate" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="OrderId" ColumnName="OrderId" />
+          <ScalarProperty Name="PaymentMethod_En" ColumnName="PaymentMethod_En" />
+          <ScalarProperty Name="PaymentMethod_Ar" ColumnName="PaymentMethod_Ar" />
+          <ScalarProperty Name="PaymentMethodId" ColumnName="PaymentMethodId" />
+          <ScalarProperty Name="Status_En" ColumnName="Status_En" />
+          <ScalarProperty Name="Status_Ar" ColumnName="Status_Ar" />
+          <ScalarProperty Name="PaymentStatusId" ColumnName="PaymentStatusId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProductImagesViews">
+      <EntityTypeMapping TypeName="companyZITSModel.ProductImagesView">
+        <MappingFragment StoreEntitySet="ProductImagesView">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserName" ColumnName="LastModifiedUserName" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserName" ColumnName="InsertedUserName" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProductRatingsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.ProductRatingsView">
+        <MappingFragment StoreEntitySet="ProductRatingsView">
+          <ScalarProperty Name="Rating" ColumnName="Rating" />
+          <ScalarProperty Name="ProductsName_En" ColumnName="ProductsName_En" />
+          <ScalarProperty Name="ProductsName_Ar" ColumnName="ProductsName_Ar" />
+          <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProductsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.ProductsView">
+        <MappingFragment StoreEntitySet="ProductsView">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserName" ColumnName="LastModifiedUserName" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserName" ColumnName="InsertedUserName" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="IsNewArrival" ColumnName="IsNewArrival" />
+          <ScalarProperty Name="IsBestSeller" ColumnName="IsBestSeller" />
+          <ScalarProperty Name="IsOffer" ColumnName="IsOffer" />
+          <ScalarProperty Name="NewPrice" ColumnName="NewPrice" />
+          <ScalarProperty Name="OldPrice" ColumnName="OldPrice" />
+          <ScalarProperty Name="CountryName_En" ColumnName="CountryName_En" />
+          <ScalarProperty Name="CountryName_Ar" ColumnName="CountryName_Ar" />
+          <ScalarProperty Name="CountryId" ColumnName="CountryId" />
+          <ScalarProperty Name="ModelName" ColumnName="ModelName" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="ProductStatusName_En" ColumnName="ProductStatusName_En" />
+          <ScalarProperty Name="ProductStatusName_Ar" ColumnName="ProductStatusName_Ar" />
+          <ScalarProperty Name="StatusId" ColumnName="StatusId" />
+          <ScalarProperty Name="CategoryName_En" ColumnName="CategoryName_En" />
+          <ScalarProperty Name="CategoryName_Ar" ColumnName="CategoryName_Ar" />
+          <ScalarProperty Name="CategoryId" ColumnName="CategoryId" />
+          <ScalarProperty Name="BrandName_En" ColumnName="BrandName_En" />
+          <ScalarProperty Name="BrandName_Ar" ColumnName="BrandName_Ar" />
+          <ScalarProperty Name="BrandId" ColumnName="BrandId" />
+          <ScalarProperty Name="Specfication_En" ColumnName="Specfication_En" />
+          <ScalarProperty Name="Specfication_Ar" ColumnName="Specfication_Ar" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProfileViews">
+      <EntityTypeMapping TypeName="companyZITSModel.ProfileView">
+        <MappingFragment StoreEntitySet="ProfileView">
+          <ScalarProperty Name="DefaultLang" ColumnName="DefaultLang" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Username" ColumnName="Username" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserTypeId" ColumnName="UserTypeId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProgramActivitiesViews">
+      <EntityTypeMapping TypeName="companyZITSModel.ProgramActivitiesView">
+        <MappingFragment StoreEntitySet="ProgramActivitiesView">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserName" ColumnName="LastModifiedUserName" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserName" ColumnName="InsertedUserName" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="ProgramActivity_En" ColumnName="ProgramActivity_En" />
+          <ScalarProperty Name="ProgramActivity_Ar" ColumnName="ProgramActivity_Ar" />
+          <ScalarProperty Name="Description2" ColumnName="Description2" />
+          <ScalarProperty Name="Description1" ColumnName="Description1" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="ProgramId" ColumnName="ProgramId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProgramFeaturesViews">
+      <EntityTypeMapping TypeName="companyZITSModel.ProgramFeaturesView">
+        <MappingFragment StoreEntitySet="ProgramFeaturesView">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserName" ColumnName="LastModifiedUserName" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserName" ColumnName="InsertedUserName" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="ProgramFeature_En" ColumnName="ProgramFeature_En" />
+          <ScalarProperty Name="ProgramFeature_Ar" ColumnName="ProgramFeature_Ar" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="ProgramId" ColumnName="ProgramId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProgramPhotosViews">
+      <EntityTypeMapping TypeName="companyZITSModel.ProgramPhotosView">
+        <MappingFragment StoreEntitySet="ProgramPhotosView">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserName" ColumnName="LastModifiedUserName" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserName" ColumnName="InsertedUserName" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="ProgramId" ColumnName="ProgramId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ReviewsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.ReviewsView">
+        <MappingFragment StoreEntitySet="ReviewsView">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertDate" ColumnName="InsertDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="SoftwareName" ColumnName="SoftwareName" />
+          <ScalarProperty Name="ActivityType" ColumnName="ActivityType" />
+          <ScalarProperty Name="ClientAddress" ColumnName="ClientAddress" />
+          <ScalarProperty Name="ClientName" ColumnName="ClientName" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SupportComplaintViews">
+      <EntityTypeMapping TypeName="companyZITSModel.SupportComplaintView">
+        <MappingFragment StoreEntitySet="SupportComplaintView">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="StatusName_EN" ColumnName="StatusName_EN" />
+          <ScalarProperty Name="StatusName_AR" ColumnName="StatusName_AR" />
+          <ScalarProperty Name="Date" ColumnName="Date" />
+          <ScalarProperty Name="Discription" ColumnName="Discription" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="ComplaintStatusId" ColumnName="ComplaintStatusId" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UPFavoritesViews">
+      <EntityTypeMapping TypeName="companyZITSModel.UPFavoritesView">
+        <MappingFragment StoreEntitySet="UPFavoritesView">
+          <ScalarProperty Name="NewPrice" ColumnName="NewPrice" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UserCartItemsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.UserCartItemsView">
+        <MappingFragment StoreEntitySet="UserCartItemsView">
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="Total" ColumnName="Total" />
+          <ScalarProperty Name="PackagePrice" ColumnName="PackagePrice" />
+          <ScalarProperty Name="ProductPrice" ColumnName="ProductPrice" />
+          <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+          <ScalarProperty Name="PackageURL" ColumnName="PackageURL" />
+          <ScalarProperty Name="PackageName_En" ColumnName="PackageName_En" />
+          <ScalarProperty Name="PackageName_Ar" ColumnName="PackageName_Ar" />
+          <ScalarProperty Name="PackageId" ColumnName="PackageId" />
+          <ScalarProperty Name="ProductURL" ColumnName="ProductURL" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UserPermsViews">
+      <EntityTypeMapping TypeName="companyZITSModel.UserPermsView">
+        <MappingFragment StoreEntitySet="UserPermsView">
+          <ScalarProperty Name="Print" ColumnName="Print" />
+          <ScalarProperty Name="Delete" ColumnName="Delete" />
+          <ScalarProperty Name="Update" ColumnName="Update" />
+          <ScalarProperty Name="Insert" ColumnName="Insert" />
+          <ScalarProperty Name="Read" ColumnName="Read" />
+          <ScalarProperty Name="Open" ColumnName="Open" />
+          <ScalarProperty Name="Caption" ColumnName="Caption" />
+          <ScalarProperty Name="ParentName" ColumnName="ParentName" />
+          <ScalarProperty Name="MenuId" ColumnName="MenuId" />
+          <ScalarProperty Name="UserTypeId" ColumnName="UserTypeId" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UsersAddressViews">
+      <EntityTypeMapping TypeName="companyZITSModel.UsersAddressView">
+        <MappingFragment StoreEntitySet="UsersAddressView">
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="CityName_En" ColumnName="CityName_En" />
+          <ScalarProperty Name="CityName_Ar" ColumnName="CityName_Ar" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+          <ScalarProperty Name="GovenmentName_En" ColumnName="GovenmentName_En" />
+          <ScalarProperty Name="GovenmentName_Ar" ColumnName="GovenmentName_Ar" />
+          <ScalarProperty Name="GovernmentId" ColumnName="GovernmentId" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UsersViews">
+      <EntityTypeMapping TypeName="companyZITSModel.UsersView">
+        <MappingFragment StoreEntitySet="UsersView">
+          <ScalarProperty Name="AppId" ColumnName="AppId" />
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="IsAdmin" ColumnName="IsAdmin" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="InsertDate" ColumnName="InsertDate" />
+          <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="City_En" ColumnName="City_En" />
+          <ScalarProperty Name="City_Ar" ColumnName="City_Ar" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+          <ScalarProperty Name="Government_En" ColumnName="Government_En" />
+          <ScalarProperty Name="Government_Ar" ColumnName="Government_Ar" />
+          <ScalarProperty Name="GovernmentId" ColumnName="GovernmentId" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Username" ColumnName="Username" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="Name_En" ColumnName="Name_En" />
+          <ScalarProperty Name="Name_Ar" ColumnName="Name_Ar" />
+          <ScalarProperty Name="UserTypeId" ColumnName="UserTypeId" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="WorkingHoursViews">
+      <EntityTypeMapping TypeName="companyZITSModel.WorkingHoursView">
+        <MappingFragment StoreEntitySet="WorkingHoursView">
+          <ScalarProperty Name="LastModifiedDate" ColumnName="LastModifiedDate" />
+          <ScalarProperty Name="LastModifiedUserId" ColumnName="LastModifiedUserId" />
+          <ScalarProperty Name="InsertedUserId" ColumnName="InsertedUserId" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="PhotoDiscription" ColumnName="PhotoDiscription" />
+          <ScalarProperty Name="PhotoTitle" ColumnName="PhotoTitle" />
+          <ScalarProperty Name="PhotoURL" ColumnName="PhotoURL" />
+          <ScalarProperty Name="ToHour" ColumnName="ToHour" />
+          <ScalarProperty Name="FromHour" ColumnName="FromHour" />
+          <ScalarProperty Name="Day_En" ColumnName="Day_En" />
+          <ScalarProperty Name="Day_Ar" ColumnName="Day_Ar" />
+          <ScalarProperty Name="RowNo" ColumnName="RowNo" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <AssociationSetMapping Name="ClientMenusSubscriptions" TypeName="companyZITSModel.ClientMenusSubscriptions" StoreEntitySet="ClientMenusSubscriptions">
+      <EndProperty Name="User">
+        <ScalarProperty Name="Id" ColumnName="UserId" />
+      </EndProperty>
+      <EndProperty Name="ClientsMenu">
+        <ScalarProperty Name="Id" ColumnName="MenuId" />
+      </EndProperty>
+    </AssociationSetMapping>
+    <AssociationSetMapping Name="DeliveryMenAreas" TypeName="companyZITSModel.DeliveryMenAreas" StoreEntitySet="DeliveryMenAreas">
+      <EndProperty Name="DeliveryMan">
+        <ScalarProperty Name="Id" ColumnName="DeliveryId" />
+      </EndProperty>
+      <EndProperty Name="City">
+        <ScalarProperty Name="Id" ColumnName="CityId" />
+      </EndProperty>
+    </AssociationSetMapping>
+  </EntityContainerMapping>
+</Mapping>

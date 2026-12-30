@@ -1,0 +1,16 @@
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\companyZITS.Core.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\companyZITS.Core.deps.json
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\companyZITS.Core.pdb
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\Microsoft.EntityFrameworkCore.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\Microsoft.EntityFrameworkCore.Relational.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\Microsoft.Extensions.Caching.Abstractions.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\Microsoft.Extensions.Caching.Memory.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\Microsoft.Extensions.Configuration.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\Microsoft.Extensions.DependencyInjection.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\Microsoft.Extensions.Logging.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\Microsoft.Extensions.Logging.Abstractions.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\Microsoft.Extensions.Options.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Release\net8.0\publish\Microsoft.Extensions.Primitives.dll

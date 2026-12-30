@@ -1,0 +1,694 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TFS\\ZitsWebSite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\productimagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\productimagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\helpers\\webapplicationextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\helpers\\webapplicationextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\usercartitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\usercartitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\usersaddresscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\usersaddresscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\ourprogramscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\ourprogramscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\workinghourscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\workinghourscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\userspermissionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\userspermissionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\uprogramscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\uprogramscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\programphotoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\programphotoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\programfeaturescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\programfeaturescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\programactivitiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\programactivitiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\productratingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\productratingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\phoneverificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\phoneverificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\packagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\packagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\ourteamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\ourteamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\menuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\menuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\landsectionphotoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\landsectionphotoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\homesettingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\homesettingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\demorequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\demorequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\currentservicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\currentservicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\contactuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\contactuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\companysystemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\companysystemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\commondatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\commondatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\brandscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\brandscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\articlephotocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\articlephotocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\controllers\\articlefavoritecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\controllers\\articlefavoritecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\helpers\\connectionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\helpers\\connectionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|d:\\tfs\\zitswebsite\\companyzits\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}|companyZITS\\companyZITS.Api.csproj|solutionrelative:companyzits\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OurProgramsController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\OurProgramsController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\OurProgramsController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\OurProgramsController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\OurProgramsController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA1wL8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:24:40.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReviewsController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ReviewsController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\ReviewsController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ReviewsController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\ReviewsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMBAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:29:50.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArticleController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ArticleController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\ArticleController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ArticleController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\ArticleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T14:42:29.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WorkingHoursController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\WorkingHoursController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\WorkingHoursController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\WorkingHoursController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\WorkingHoursController.cs",
+              "ViewState": "AgIAAMsBAAAAAAAAAAAiwMIBAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:31:54.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Program.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Program.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Program.cs",
+              "RelativeToolTip": "companyZITS\\Program.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAAHEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T15:35:28.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebApplicationExtension.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Helpers\\WebApplicationExtension.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Helpers\\WebApplicationExtension.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Helpers\\WebApplicationExtension.cs",
+              "RelativeToolTip": "companyZITS\\Helpers\\WebApplicationExtension.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAA2wDUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T15:37:41.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductImagesController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ProductImagesController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\ProductImagesController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ProductImagesController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\ProductImagesController.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAAAowAcBAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T14:46:08.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T15:46:47.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserCartItemsController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\UserCartItemsController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\UserCartItemsController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\UserCartItemsController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\UserCartItemsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:30:26.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsersAddressController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\UsersAddressController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\UsersAddressController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\UsersAddressController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\UsersAddressController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:30:38.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAADoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:27:08.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:31:00.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UsersPermissionsController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\UsersPermissionsController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\UsersPermissionsController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\UsersPermissionsController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\UsersPermissionsController.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAxwIUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:31:39.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UProgramsController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\UProgramsController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\UProgramsController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\UProgramsController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\UProgramsController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:30:22.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProgramPhotosController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ProgramPhotosController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\ProgramPhotosController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ProgramPhotosController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\ProgramPhotosController.cs",
+              "ViewState": "AgIAAEYBAAAAAAAAAAAAAD4BAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:29:30.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProgramFeaturesController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ProgramFeaturesController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\ProgramFeaturesController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ProgramFeaturesController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\ProgramFeaturesController.cs",
+              "ViewState": "AgIAAKEBAAAAAAAAAAAiwJQBAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:28:10.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProgramActivitiesController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ProgramActivitiesController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\ProgramActivitiesController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ProgramActivitiesController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\ProgramActivitiesController.cs",
+              "ViewState": "AgIAAJUBAAAAAAAAAAA2wJYBAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:27:41.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductRatingController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ProductRatingController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\ProductRatingController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ProductRatingController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\ProductRatingController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAYwI4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:26:50.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PhoneVerificationsController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\PhoneVerificationsController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\PhoneVerificationsController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\PhoneVerificationsController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\PhoneVerificationsController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAIAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:26:18.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\PaymentsController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAuwNEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:25:56.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PackagesController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\PackagesController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\PackagesController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\PackagesController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\PackagesController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAmwA0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:25:48.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OurTeamsController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\OurTeamsController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\OurTeamsController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\OurTeamsController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\OurTeamsController.cs",
+              "ViewState": "AgIAAKQBAAAAAAAAAAAiwJUBAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:25:15.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MenusController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\MenusController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\MenusController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\MenusController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\MenusController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA3wAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:24:05.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LandSectionPhotosController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\LandSectionPhotosController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\LandSectionPhotosController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\LandSectionPhotosController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\LandSectionPhotosController.cs",
+              "ViewState": "AgIAAKoBAAAAAAAAAAAiwJcBAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:23:30.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "HomeSettingsController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\HomeSettingsController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\HomeSettingsController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\HomeSettingsController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\HomeSettingsController.cs",
+              "ViewState": "AgIAAF8BAAAAAAAAAAAuwE4BAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:23:03.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:22:59.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DemoRequestsController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\DemoRequestsController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\DemoRequestsController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\DemoRequestsController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\DemoRequestsController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAUwLUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:22:33.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CurrentServicesController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\CurrentServicesController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\CurrentServicesController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\CurrentServicesController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\CurrentServicesController.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAiwMwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:22:07.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CompanySystemController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\CompanySystemController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\CompanySystemController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\CompanySystemController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\CompanySystemController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:21:37.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ContactUsController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ContactUsController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\ContactUsController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ContactUsController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\ContactUsController.cs",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAxwMEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:21:36.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CommonDataController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\CommonDataController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\CommonDataController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\CommonDataController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\CommonDataController.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAA7wCkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:21:21.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ClientsController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ClientsController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\ClientsController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ClientsController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\ClientsController.cs",
+              "ViewState": "AgIAAFgBAAAAAAAAAAAqwEMBAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:20:53.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAOYBAAAAAAAAAAAiwEUBAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:20:00.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BrandsController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\BrandsController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\BrandsController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\BrandsController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\BrandsController.cs",
+              "ViewState": "AgIAANcBAAAAAAAAAAAgwDcBAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:19:23.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:19:22.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ArticlePhotoController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ArticlePhotoController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\ArticlePhotoController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ArticlePhotoController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\ArticlePhotoController.cs",
+              "ViewState": "AgIAADcBAAAAAAAAAAAAAMUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:18:56.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ArticleFavoriteController.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ArticleFavoriteController.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Controllers\\ArticleFavoriteController.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Controllers\\ArticleFavoriteController.cs",
+              "RelativeToolTip": "companyZITS\\Controllers\\ArticleFavoriteController.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAmwG8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:18:32.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\appsettings.json",
+              "RelativeDocumentMoniker": "companyZITS\\appsettings.json",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\appsettings.json",
+              "RelativeToolTip": "companyZITS\\appsettings.json",
+              "ViewState": "AgIAACcAAAAAAAAAAAAqwDMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-30T15:36:58.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ConnectionHelper.cs",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Helpers\\ConnectionHelper.cs",
+              "RelativeDocumentMoniker": "companyZITS\\Helpers\\ConnectionHelper.cs",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Helpers\\ConnectionHelper.cs",
+              "RelativeToolTip": "companyZITS\\Helpers\\ConnectionHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T15:36:48.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\TFS\\ZitsWebSite\\companyZITS\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "companyZITS\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\TFS\\ZitsWebSite\\companyZITS\\Properties\\launchSettings.json",
+              "RelativeToolTip": "companyZITS\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-30T15:23:21.658Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Debug\net8.0\companyZITS.Core.deps.json
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Debug\net8.0\companyZITS.Core.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\bin\Debug\net8.0\companyZITS.Core.pdb
+D:\TFS\ZitsWebSite\companyZITS.Core\obj\Debug\net8.0\companyZITS.Core.csproj.AssemblyReference.cache
+D:\TFS\ZitsWebSite\companyZITS.Core\obj\Debug\net8.0\companyZITS.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\TFS\ZitsWebSite\companyZITS.Core\obj\Debug\net8.0\companyZITS.Core.AssemblyInfoInputs.cache
+D:\TFS\ZitsWebSite\companyZITS.Core\obj\Debug\net8.0\companyZITS.Core.AssemblyInfo.cs
+D:\TFS\ZitsWebSite\companyZITS.Core\obj\Debug\net8.0\companyZITS.Core.csproj.CoreCompileInputs.cache
+D:\TFS\ZitsWebSite\companyZITS.Core\obj\Debug\net8.0\companyZITS.Core.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\obj\Debug\net8.0\refint\companyZITS.Core.dll
+D:\TFS\ZitsWebSite\companyZITS.Core\obj\Debug\net8.0\companyZITS.Core.pdb
+D:\TFS\ZitsWebSite\companyZITS.Core\obj\Debug\net8.0\ref\companyZITS.Core.dll

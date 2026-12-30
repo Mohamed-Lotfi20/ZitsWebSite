@@ -1,0 +1,79 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35208.52
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "companyZITS.Api", "companyZITS\companyZITS.Api.csproj", "{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "companyZITS.Core", "companyZITS.Core\companyZITS.Core.csproj", "{EAF5B967-4F7B-42DE-964C-D65F5E1DB188}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "companyZITS.EF", "companyZITS.EF\companyZITS.EF.csproj", "{B02F703C-4464-4541-BD32-0D70E47C04F8}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "companyZITS.Services", "companyZITS.Services\companyZITS.Services.csproj", "{42ECF0F3-9CE9-4FCE-8179-423815C3B297}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsFormsApp1", "WindowsFormsApp1\WindowsFormsApp1.csproj", "{DC0E32C8-24E0-4657-B402-F47CE40C32E9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD4D67A1-D19B-475B-A74D-BBF5BD8B35E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EAF5B967-4F7B-42DE-964C-D65F5E1DB188}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EAF5B967-4F7B-42DE-964C-D65F5E1DB188}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EAF5B967-4F7B-42DE-964C-D65F5E1DB188}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EAF5B967-4F7B-42DE-964C-D65F5E1DB188}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B02F703C-4464-4541-BD32-0D70E47C04F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B02F703C-4464-4541-BD32-0D70E47C04F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B02F703C-4464-4541-BD32-0D70E47C04F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B02F703C-4464-4541-BD32-0D70E47C04F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42ECF0F3-9CE9-4FCE-8179-423815C3B297}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42ECF0F3-9CE9-4FCE-8179-423815C3B297}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42ECF0F3-9CE9-4FCE-8179-423815C3B297}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42ECF0F3-9CE9-4FCE-8179-423815C3B297}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC0E32C8-24E0-4657-B402-F47CE40C32E9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC0E32C8-24E0-4657-B402-F47CE40C32E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC0E32C8-24E0-4657-B402-F47CE40C32E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC0E32C8-24E0-4657-B402-F47CE40C32E9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AD81169A-797E-401C-9AB5-CA6C1F18FF19}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 5
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = https://dev.azure.com/midozahran18
+		SccProjectUniqueName0 = WindowsFormsApp1\\WindowsFormsApp1.csproj
+		SccProjectName0 = WindowsFormsApp1
+		SccAuxPath0 = https://dev.azure.com/midozahran18
+		SccLocalPath0 = WindowsFormsApp1
+		SccProvider0 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName1 = companyZITS\\companyZITS.Api.csproj
+		SccProjectName1 = companyZITS
+		SccAuxPath1 = https://dev.azure.com/midozahran18
+		SccLocalPath1 = companyZITS
+		SccProvider1 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName2 = companyZITS.Core\\companyZITS.Core.csproj
+		SccProjectName2 = companyZITS.Core
+		SccAuxPath2 = https://dev.azure.com/midozahran18
+		SccLocalPath2 = companyZITS.Core
+		SccProvider2 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName3 = companyZITS.EF\\companyZITS.EF.csproj
+		SccProjectName3 = companyZITS.EF
+		SccAuxPath3 = https://dev.azure.com/midozahran18
+		SccLocalPath3 = companyZITS.EF
+		SccProvider3 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName4 = companyZITS.Services\\companyZITS.Services.csproj
+		SccProjectName4 = companyZITS.Services
+		SccAuxPath4 = https://dev.azure.com/midozahran18
+		SccLocalPath4 = companyZITS.Services
+		SccProvider4 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="JobZITSModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityContainer Name="JobZITSEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="CompanyGalleries" EntityType="JobZITSModel.CompanyGallery" />
+    <EntitySet Name="JSHoppiesInterestsViews" EntityType="JobZITSModel.JSHoppiesInterestsView" />
+    <EntitySet Name="CompanyGalleryViews" EntityType="JobZITSModel.CompanyGalleryView" />
+    <EntitySet Name="CompanySMPLinksViews" EntityType="JobZITSModel.CompanySMPLinksView" />
+    <EntitySet Name="UserDevicesViews" EntityType="JobZITSModel.UserDevicesView" />
+    <EntitySet Name="Menus" EntityType="JobZITSModel.Menu" />
+  </EntityContainer>
+  <EntityType Name="CompanyGallery">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="CompanyId" Type="Int32" Nullable="false" />
+    <Property Name="UserId" Type="Int32" />
+    <Property Name="AltText" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Discription" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="ImageURL" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="JSHoppiesInterestsView">
+    <Key>
+      <PropertyRef Name="Id" />
+      <PropertyRef Name="JSId" />
+      <PropertyRef Name="UserId" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="RowNo" Type="Int64" />
+    <Property Name="JSId" Type="Int32" Nullable="false" />
+    <Property Name="UserId" Type="Int32" Nullable="false" />
+    <Property Name="Title" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Details" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="CompanyGalleryView">
+    <Key>
+      <PropertyRef Name="Id" />
+      <PropertyRef Name="CompanyId" />
+      <PropertyRef Name="Name_Ar" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="RowNo" Type="Int64" />
+    <Property Name="UserId" Type="Int32" />
+    <Property Name="CompanyId" Type="Int32" Nullable="false" />
+    <Property Name="Name_Ar" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Name_En" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="AltText" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Discription" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="ImageURL" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="CompanySMPLinksView">
+    <Key>
+      <PropertyRef Name="Id" />
+      <PropertyRef Name="CompanyId" />
+      <PropertyRef Name="Name_Ar" />
+      <PropertyRef Name="SMPId" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="RowNo" Type="Int64" />
+    <Property Name="CompanyId" Type="Int32" Nullable="false" />
+    <Property Name="Name_Ar" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Name_En" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="SMPId" Type="Int32" Nullable="false" />
+    <Property Name="Platform_Ar" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Platform_En" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Link" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="UserId" Type="Int32" />
+  </EntityType>
+  <EntityType Name="UserDevicesView">
+    <Key>
+      <PropertyRef Name="Id" />
+      <PropertyRef Name="UserId" />
+      <PropertyRef Name="FullName" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="RowNo" Type="Int64" />
+    <Property Name="UserId" Type="Int32" Nullable="false" />
+    <Property Name="FullName" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="FCM" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="LastLoginTime" Type="DateTime" Precision="3" />
+    <Property Name="IsLogined" Type="Boolean" />
+    <Property Name="DeviceName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DeviceModel" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="Address" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="IPAddress" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="Menu">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="ParentId" Type="Int32" />
+    <Property Name="Caption" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="FormName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ShortCutKeys" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+  </EntityType>
+</Schema>

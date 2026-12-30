@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="JobZITSModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="CompanyGallery">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CompanyId" Type="int" Nullable="false" />
+    <Property Name="UserId" Type="int" />
+    <Property Name="AltText" Type="nvarchar" MaxLength="50" />
+    <Property Name="Discription" Type="nvarchar(max)" />
+    <Property Name="ImageURL" Type="nvarchar" MaxLength="150" />
+  </EntityType>
+  <EntityType Name="Menus">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" Nullable="false" />
+    <Property Name="ParentId" Type="int" />
+    <Property Name="Caption" Type="nvarchar" MaxLength="50" />
+    <Property Name="FormName" Type="nvarchar" MaxLength="50" />
+    <Property Name="ShortCutKeys" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'db_a634e5_jobzits.dbo.CompanyGalleryView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="CompanyGalleryView">
+    <Key>
+      <PropertyRef Name="Id" />
+      <PropertyRef Name="CompanyId" />
+      <PropertyRef Name="Name_Ar" />
+    </Key>
+    <Property Name="Id" Type="int" Nullable="false" />
+    <Property Name="RowNo" Type="bigint" />
+    <Property Name="UserId" Type="int" />
+    <Property Name="CompanyId" Type="int" Nullable="false" />
+    <Property Name="Name_Ar" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Name_En" Type="nvarchar" MaxLength="50" />
+    <Property Name="AltText" Type="nvarchar" MaxLength="50" />
+    <Property Name="Discription" Type="nvarchar(max)" />
+    <Property Name="ImageURL" Type="nvarchar" MaxLength="150" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'db_a634e5_jobzits.dbo.CompanySMPLinksView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="CompanySMPLinksView">
+    <Key>
+      <PropertyRef Name="Id" />
+      <PropertyRef Name="CompanyId" />
+      <PropertyRef Name="Name_Ar" />
+      <PropertyRef Name="SMPId" />
+    </Key>
+    <Property Name="Id" Type="int" Nullable="false" />
+    <Property Name="RowNo" Type="bigint" />
+    <Property Name="UserId" Type="int" />
+    <Property Name="CompanyId" Type="int" Nullable="false" />
+    <Property Name="Name_Ar" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Name_En" Type="nvarchar" MaxLength="50" />
+    <Property Name="SMPId" Type="int" Nullable="false" />
+    <Property Name="Platform_Ar" Type="nvarchar" MaxLength="50" />
+    <Property Name="Platform_En" Type="nvarchar" MaxLength="50" />
+    <Property Name="Link" Type="nvarchar(max)" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'db_a634e5_jobzits.dbo.JSHoppiesInterestsView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="JSHoppiesInterestsView">
+    <Key>
+      <PropertyRef Name="Id" />
+      <PropertyRef Name="JSId" />
+      <PropertyRef Name="UserId" />
+    </Key>
+    <Property Name="Id" Type="int" Nullable="false" />
+    <Property Name="RowNo" Type="bigint" />
+    <Property Name="JSId" Type="int" Nullable="false" />
+    <Property Name="UserId" Type="int" Nullable="false" />
+    <Property Name="Title" Type="nvarchar" MaxLength="50" />
+    <Property Name="Details" Type="nvarchar(max)" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'db_a634e5_jobzits.dbo.UserDevicesView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="UserDevicesView">
+    <Key>
+      <PropertyRef Name="Id" />
+      <PropertyRef Name="UserId" />
+      <PropertyRef Name="FullName" />
+    </Key>
+    <Property Name="Id" Type="int" Nullable="false" />
+    <Property Name="RowNo" Type="bigint" />
+    <Property Name="UserId" Type="int" Nullable="false" />
+    <Property Name="FullName" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="FCM" Type="nvarchar" MaxLength="200" />
+    <Property Name="LastLoginTime" Type="datetime" />
+    <Property Name="IsLogined" Type="bit" />
+    <Property Name="DeviceName" Type="nvarchar" MaxLength="50" />
+    <Property Name="DeviceModel" Type="nvarchar" MaxLength="100" />
+    <Property Name="Address" Type="nvarchar" MaxLength="200" />
+    <Property Name="IPAddress" Type="nvarchar" MaxLength="100" />
+  </EntityType>
+  <EntityContainer Name="JobZITSModelStoreContainer">
+    <EntitySet Name="CompanyGallery" EntityType="Self.CompanyGallery" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Menus" EntityType="Self.Menus" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CompanyGalleryView" EntityType="Self.CompanyGalleryView" store:Type="Views" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+    [CompanyGalleryView].[Id] AS [Id], 
+    [CompanyGalleryView].[RowNo] AS [RowNo], 
+    [CompanyGalleryView].[UserId] AS [UserId], 
+    [CompanyGalleryView].[CompanyId] AS [CompanyId], 
+    [CompanyGalleryView].[Name_Ar] AS [Name_Ar], 
+    [CompanyGalleryView].[Name_En] AS [Name_En], 
+    [CompanyGalleryView].[AltText] AS [AltText], 
+    [CompanyGalleryView].[Discription] AS [Discription], 
+    [CompanyGalleryView].[ImageURL] AS [ImageURL]
+    FROM [dbo].[CompanyGalleryView] AS [CompanyGalleryView]</DefiningQuery>
+    </EntitySet>
+    <EntitySet Name="CompanySMPLinksView" EntityType="Self.CompanySMPLinksView" store:Type="Views" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+    [CompanySMPLinksView].[Id] AS [Id], 
+    [CompanySMPLinksView].[RowNo] AS [RowNo], 
+    [CompanySMPLinksView].[UserId] AS [UserId], 
+    [CompanySMPLinksView].[CompanyId] AS [CompanyId], 
+    [CompanySMPLinksView].[Name_Ar] AS [Name_Ar], 
+    [CompanySMPLinksView].[Name_En] AS [Name_En], 
+    [CompanySMPLinksView].[SMPId] AS [SMPId], 
+    [CompanySMPLinksView].[Platform_Ar] AS [Platform_Ar], 
+    [CompanySMPLinksView].[Platform_En] AS [Platform_En], 
+    [CompanySMPLinksView].[Link] AS [Link]
+    FROM [dbo].[CompanySMPLinksView] AS [CompanySMPLinksView]</DefiningQuery>
+    </EntitySet>
+    <EntitySet Name="JSHoppiesInterestsView" EntityType="Self.JSHoppiesInterestsView" store:Type="Views" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+    [JSHoppiesInterestsView].[Id] AS [Id], 
+    [JSHoppiesInterestsView].[RowNo] AS [RowNo], 
+    [JSHoppiesInterestsView].[JSId] AS [JSId], 
+    [JSHoppiesInterestsView].[UserId] AS [UserId], 
+    [JSHoppiesInterestsView].[Title] AS [Title], 
+    [JSHoppiesInterestsView].[Details] AS [Details]
+    FROM [dbo].[JSHoppiesInterestsView] AS [JSHoppiesInterestsView]</DefiningQuery>
+    </EntitySet>
+    <EntitySet Name="UserDevicesView" EntityType="Self.UserDevicesView" store:Type="Views" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+    [UserDevicesView].[Id] AS [Id], 
+    [UserDevicesView].[RowNo] AS [RowNo], 
+    [UserDevicesView].[UserId] AS [UserId], 
+    [UserDevicesView].[FullName] AS [FullName], 
+    [UserDevicesView].[FCM] AS [FCM], 
+    [UserDevicesView].[LastLoginTime] AS [LastLoginTime], 
+    [UserDevicesView].[IsLogined] AS [IsLogined], 
+    [UserDevicesView].[DeviceName] AS [DeviceName], 
+    [UserDevicesView].[DeviceModel] AS [DeviceModel], 
+    [UserDevicesView].[Address] AS [Address], 
+    [UserDevicesView].[IPAddress] AS [IPAddress]
+    FROM [dbo].[UserDevicesView] AS [UserDevicesView]</DefiningQuery>
+    </EntitySet>
+  </EntityContainer>
+</Schema>
